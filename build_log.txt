@@ -1,18 +1,4 @@
-SB Vicenza Cesena 1 8 1T None None
-corners espn SB Palermo Benevento 6 5 1T None None
-corners espn LL Betis Vallecano 9 2 1T 3 0
-corners espn LL Malaga Ath Bilbao 9 5 1T 2 4
-corners espn LL Elche Ath Madrid 5 1 1T 1 0
-corners espn LL Real Madrid Alaves 13 1 1T 5 0
-corners espn LL Levante Santander 9 5 1T 5 3
-corners espn LL2 Las Palmas Andorra 3 5 1T None None
-corners espn LL2 Albacete Tenerife 4 10 1T None None
-corners espn LL2 Eldense Girona 8 3 1T None None
-corners espn LL2 Eibar Burgos 6 6 1T None None
-corners espn LL2 Valladolid Sociedad B 7 4 1T None None
-corners espn LL2 Leganes Sabadell 5 9 1T None None
-corners espn L1 Angers Lens 3 2 1T 1 1
-corners espn L1 Le Havre Strasbourg 5 3 1T 3 1
+ L1 Le Havre Strasbourg 5 3 1T 3 1
 corners espn L1 Le Mans Lille 6 3 1T 2 1
 corners espn L1 Nice Troyes 7 7 1T 6 5
 corners espn L1 Paris FC Lorient 10 4 1T 7 3
@@ -38,13 +24,22 @@ corners espn TUR Rizespor Kasimpasa 5 2 1T None None
 corners espn GRE Iraklis Panetolikos 3 2 1T None None
 corners espn GRE Volos NFC Asteras Tripolis 6 8 1T None None
 corners espn GRE Kifisia Kalamata 4 5 1T None None
+corners espn BRA Botafogo RJ Bahia 7 3 1T 4 1
 corners espn BRA Fluminense Cruzeiro 4 5 1T 1 3
+corners espn ARG Velez Sarsfield Independiente 7 12 1T 2 7
+corners espn ARG Instituto River Plate 1 4 1T 0 1
 corners espn DNK Sonderjyske Brondby 4 4 1T None None
+corners espn JPN Mito V-Varen Nagasaki 7 3 1T None None
+corners espn JPN Yokohama F. Marinos FC Tokyo 3 6 1T None None
+corners espn JPN Kawasaki Frontale Gamba Osaka 6 7 1T None None
+corners espn JPN Nagoya Grampus Avispa Fukuoka 7 2 1T None None
 corners espn JPN Kyoto Cerezo Osaka 2 7 1T None None
 corners espn JPN Shimizu S-Pulse Urawa Reds 3 8 1T None None
 corners espn JPN Kashima Antlers Okayama 10 2 1T None None
 corners espn JPN Vissel Kobe Chiba 3 3 1T None None
 corners espn JPN Kashiwa Reysol Sanfrecce Hiroshima 4 8 1T None None
+corners espn MEX Atlas Toluca 10 10 1T 4 4
+corners espn MEX Club America Monterrey 4 7 1T 2 4
 corners espn NOR Bodo/Glimt KFUM Oslo 8 5 1T None None
 corners espn NOR Rosenborg Molde 13 0 1T None None
 corners espn RUS Rubin Kazan Akron Togliatti 7 2 1T None None
@@ -53,11 +48,14 @@ corners espn RUS Baltika Akhmat Grozny 4 3 1T None None
 corners espn USA Charlotte Chicago Fire 4 6 1T 3 1
 corners espn USA Houston Dynamo San Jose Earthquakes 6 2 1T 3 1
 corners espn USA Philadelphia Union New England Revolution 5 0 1T 3 0
+corners espn USA FC Cincinnati Nashville SC 4 9 1T 2 4
+corners espn USA Los Angeles FC St. Louis City 3 9 1T None None
+corners espn USA Portland Timbers FC Dallas 4 6 1T 3 2
 corners espn USA Columbus Crew Inter Miami 8 6 1T 6 2
 corners espn USA Real Salt Lake Vancouver Whitecaps 5 6 1T 2 2
-resultados: 442
+resultados: 454
 {
- "generated": "2026-11-29T00:39:39.125366+00:00",
+ "generated": "2026-11-29T08:47:41.508394+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -205,4 +203,4 @@ resultados: 442
     "Rotherham",
     "Sheffield Weds",
     "Steven
-partidos: 344
+partidos: 333
