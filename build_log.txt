@@ -1,26 +1,6 @@
- L1 Le Havre Strasbourg 5 3 1T 3 1
-corners espn L1 Le Mans Lille 6 3 1T 2 1
-corners espn L1 Nice Troyes 7 7 1T 6 5
-corners espn L1 Paris FC Lorient 10 4 1T 7 3
-corners espn L1 Brest Paris FC 3 5 1T 3 3
-corners espn ERE Excelsior Telstar 12 4 1T 7 2
-corners espn ERE PSV Eindhoven Go Ahead Eagles 6 8 1T 1 2
-corners espn ERE Cambuur Sparta Rotterdam 4 2 1T 0 1
-corners espn ERE Groningen Willem II 6 1 1T 3 1
-corners espn BEL Westerlo RAAL La Louviere 9 5 1T None None
-corners espn BEL Cercle Brugge Mechelen 6 4 1T None None
-corners espn BEL Lommel SK Waregem 11 1 1T None None
-corners espn BEL Charleroi Beveren 3 5 1T None None
-corners espn BEL Oud-Heverlee Leuven Kortrijk 9 2 1T None None
-corners espn POR Arouca Rio Ave 5 4 1T 1 2
-corners espn POR Moreirense Santa Clara 6 6 1T 2 5
-corners espn POR Academico Viseu Alverca 11 3 1T 4 1
-corners espn POR Guimaraes Estrela 8 3 1T 2 1
-corners espn POR Maritimo Nacional 9 1 1T None None
-corners espn TUR Samsunspor Genclerbirligi 5 1 1T None None
-corners espn TUR Gaziantep Amedspor 4 6 1T None None
-corners espn TUR Alanyaspor Konyaspor 3 3 1T None None
-corners espn TUR Rizespor Kasimpasa 5 2 1T None None
+espor Kasimpasa 5 2 1T None None
+corners espn GRE Atromitos Panathinaikos 2 4 1T None None
+corners espn GRE OFI Crete Levadeiakos 6 7 1T None None
 corners espn GRE Iraklis Panetolikos 3 2 1T None None
 corners espn GRE Volos NFC Asteras Tripolis 6 8 1T None None
 corners espn GRE Kifisia Kalamata 4 5 1T None None
@@ -28,11 +8,15 @@ corners espn BRA Botafogo RJ Bahia 7 3 1T 4 1
 corners espn BRA Fluminense Cruzeiro 4 5 1T 1 3
 corners espn ARG Velez Sarsfield Independiente 7 12 1T 2 7
 corners espn ARG Instituto River Plate 1 4 1T 0 1
+corners espn DNK Lyngby Viborg 10 4 1T None None
+corners espn DNK Randers FC Horsens 6 7 1T None None
+corners espn DNK FC Copenhagen Midtjylland 4 3 1T None None
 corners espn DNK Sonderjyske Brondby 4 4 1T None None
 corners espn JPN Mito V-Varen Nagasaki 7 3 1T None None
 corners espn JPN Yokohama F. Marinos FC Tokyo 3 6 1T None None
 corners espn JPN Kawasaki Frontale Gamba Osaka 6 7 1T None None
 corners espn JPN Nagoya Grampus Avispa Fukuoka 7 2 1T None None
+corners espn JPN Machida FC Tokyo 2 6 1T None None
 corners espn JPN Kyoto Cerezo Osaka 2 7 1T None None
 corners espn JPN Shimizu S-Pulse Urawa Reds 3 8 1T None None
 corners espn JPN Kashima Antlers Okayama 10 2 1T None None
@@ -40,11 +24,26 @@ corners espn JPN Vissel Kobe Chiba 3 3 1T None None
 corners espn JPN Kashiwa Reysol Sanfrecce Hiroshima 4 8 1T None None
 corners espn MEX Atlas Toluca 10 10 1T 4 4
 corners espn MEX Club America Monterrey 4 7 1T 2 4
+corners espn NOR Fredrikstad Aalesund 14 4 1T None None
+corners espn NOR Start Sarpsborg 08 5 4 1T None None
+corners espn NOR Sandefjord Tromso 4 3 1T None None
+corners espn NOR Brann Kristiansund 8 4 1T None None
 corners espn NOR Bodo/Glimt KFUM Oslo 8 5 1T None None
 corners espn NOR Rosenborg Molde 13 0 1T None None
+corners espn RUS Orenburg Rodina Moscow 5 3 1T None None
+corners espn RUS FK Rostov Krasnodar 4 2 1T None None
+corners espn RUS Krylya Sovetov Dynamo Moscow 6 2 1T None None
 corners espn RUS Rubin Kazan Akron Togliatti 7 2 1T None None
 corners espn RUS CSKA Moscow Zenit 5 3 1T None None
 corners espn RUS Baltika Akhmat Grozny 4 3 1T None None
+corners espn SWE Degerfors Orgryte 5 2 1T None None
+corners espn SWE Djurgarden Hacken 2 4 1T None None
+corners espn SWE Halmstad Mjallby 6 2 1T None None
+corners espn SWE Elfsborg GAIS 6 4 1T None None
+corners espn SWE Goteborg Sirius 3 0 1T None None
+corners espn SWE Kalmar AIK 3 0 1T None None
+corners espn SWE Malmo FF Brommapojkarna 7 7 1T None None
+corners espn SWE Vasteras SK Hammarby 2 8 1T None None
 corners espn USA Charlotte Chicago Fire 4 6 1T 3 1
 corners espn USA Houston Dynamo San Jose Earthquakes 6 2 1T 3 1
 corners espn USA Philadelphia Union New England Revolution 5 0 1T 3 0
@@ -53,9 +52,9 @@ corners espn USA Los Angeles FC St. Louis City 3 9 1T None None
 corners espn USA Portland Timbers FC Dallas 4 6 1T 3 2
 corners espn USA Columbus Crew Inter Miami 8 6 1T 6 2
 corners espn USA Real Salt Lake Vancouver Whitecaps 5 6 1T 2 2
-resultados: 454
+resultados: 507
 {
- "generated": "2026-11-29T08:47:41.508394+00:00",
+ "generated": "2026-11-29T17:51:33.447830+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -91,21 +90,21 @@ resultados: 454
    "fav": false,
    "fixtures_fd": 10,
    "name_map": {
-    "Brighton & Hove Albion": "Brighton",
-    "Newcastle United": "Newcastle",
-    "Hull City": "Hull",
-    "AFC Bournemouth": "Bournemouth",
-    "Tottenham Hotspur": "Tottenham",
     "Manchester City": "Man City",
     "Coventry City": "Coventry",
     "Ipswich Town": "Ipswich",
+    "Hull City": "Hull",
     "Nottingham Forest": "Nott'm Forest",
     "Leeds United": "Leeds",
-    "Manchester United": "Man United"
+    "AFC Bournemouth": "Bournemouth",
+    "Brighton & Hove Albion": "Brighton",
+    "Newcastle United": "Newcastle",
+    "Manchester United": "Man United",
+    "Tottenham Hotspur": "Tottenham"
    },
-   "fixtures_espn": 26,
+   "fixtures_espn": 21,
    "espn_unmatched": 0,
-   "matches": 26
+   "matches": 21
   },
   "ENG": {
    "name": "Championship",
@@ -148,12 +147,12 @@ resultados: 454
    "fav": true,
    "fixtures_fd": 12,
    "name_map": {
-    "Swansea City": "Swansea",
-    "Cardiff City": "Cardiff",
     "West Ham United": "West Ham",
     "Bolton Wanderers": "Bolton",
     "Blackburn Rovers": "Blackburn",
+    "Swansea City": "Swansea",
     "Derby County": "Derby",
+    "Cardiff City": "Cardiff",
     "Lincoln City": "Lincoln",
     "Charlton Athletic": "Charlton",
     "Birmingham City": "Birmingham",
@@ -164,9 +163,9 @@ resultados: 454
     "Wolverhampton Wanderers": "Wolves",
     "Preston North End": "Preston"
    },
-   "fixtures_espn": 13,
+   "fixtures_espn": 12,
    "espn_unmatched": 0,
-   "matches": 13
+   "matches": 12
   },
   "EL1": {
    "name": "League One",
@@ -203,4 +202,4 @@ resultados: 454
     "Rotherham",
     "Sheffield Weds",
     "Steven
-partidos: 333
+partidos: 288
