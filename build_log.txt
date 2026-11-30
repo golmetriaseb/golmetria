@@ -1,17 +1,17 @@
-espor Kasimpasa 5 2 1T None None
-corners espn GRE Atromitos Panathinaikos 2 4 1T None None
-corners espn GRE OFI Crete Levadeiakos 6 7 1T None None
-corners espn GRE Iraklis Panetolikos 3 2 1T None None
-corners espn GRE Volos NFC Asteras Tripolis 6 8 1T None None
-corners espn GRE Kifisia Kalamata 4 5 1T None None
+ espn GRE Kifisia Kalamata 4 5 1T None None
+corners espn BRA Coritiba Flamengo RJ 2 5 1T 2 1
+corners espn BRA Vitoria Santos 5 6 1T 2 5
+corners espn BRA Corinthians Gremio 4 2 1T 2 1
+corners espn BRA Internacional Bragantino 7 9 1T None None
+corners espn BRA Mirassol Athletico-PR 3 4 1T None None
 corners espn BRA Botafogo RJ Bahia 7 3 1T 4 1
-corners espn BRA Fluminense Cruzeiro 4 5 1T 1 3
+corners espn ARG Rosario Central Barracas Central 8 4 1T 2 0
 corners espn ARG Velez Sarsfield Independiente 7 12 1T 2 7
 corners espn ARG Instituto River Plate 1 4 1T 0 1
 corners espn DNK Lyngby Viborg 10 4 1T None None
 corners espn DNK Randers FC Horsens 6 7 1T None None
 corners espn DNK FC Copenhagen Midtjylland 4 3 1T None None
-corners espn DNK Sonderjyske Brondby 4 4 1T None None
+corners espn DNK Silkeborg Aarhus 3 7 1T None None
 corners espn JPN Mito V-Varen Nagasaki 7 3 1T None None
 corners espn JPN Yokohama F. Marinos FC Tokyo 3 6 1T None None
 corners espn JPN Kawasaki Frontale Gamba Osaka 6 7 1T None None
@@ -27,12 +27,14 @@ corners espn MEX Club America Monterrey 4 7 1T 2 4
 corners espn NOR Fredrikstad Aalesund 14 4 1T None None
 corners espn NOR Start Sarpsborg 08 5 4 1T None None
 corners espn NOR Sandefjord Tromso 4 3 1T None None
-corners espn NOR Brann Kristiansund 8 4 1T None None
+corners espn NOR Brann Kristiansund 8 5 1T None None
+corners espn NOR Viking Valerenga 18 4 1T None None
 corners espn NOR Bodo/Glimt KFUM Oslo 8 5 1T None None
 corners espn NOR Rosenborg Molde 13 0 1T None None
 corners espn RUS Orenburg Rodina Moscow 5 3 1T None None
 corners espn RUS FK Rostov Krasnodar 4 2 1T None None
 corners espn RUS Krylya Sovetov Dynamo Moscow 6 2 1T None None
+corners espn RUS Lokomotiv Moscow Dynamo Makhachkala 8 5 1T None None
 corners espn RUS Rubin Kazan Akron Togliatti 7 2 1T None None
 corners espn RUS CSKA Moscow Zenit 5 3 1T None None
 corners espn RUS Baltika Akhmat Grozny 4 3 1T None None
@@ -50,11 +52,9 @@ corners espn USA Philadelphia Union New England Revolution 5 0 1T 3 0
 corners espn USA FC Cincinnati Nashville SC 4 9 1T 2 4
 corners espn USA Los Angeles FC St. Louis City 3 9 1T None None
 corners espn USA Portland Timbers FC Dallas 4 6 1T 3 2
-corners espn USA Columbus Crew Inter Miami 8 6 1T 6 2
-corners espn USA Real Salt Lake Vancouver Whitecaps 5 6 1T 2 2
-resultados: 507
+resultados: 511
 {
- "generated": "2026-11-29T17:51:33.447830+00:00",
+ "generated": "2026-11-30T00:15:41.095922+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -90,11 +90,11 @@ resultados: 507
    "fav": false,
    "fixtures_fd": 10,
    "name_map": {
-    "Manchester City": "Man City",
     "Coventry City": "Coventry",
     "Ipswich Town": "Ipswich",
     "Hull City": "Hull",
     "Nottingham Forest": "Nott'm Forest",
+    "Manchester City": "Man City",
     "Leeds United": "Leeds",
     "AFC Bournemouth": "Bournemouth",
     "Brighton & Hove Albion": "Brighton",
@@ -102,9 +102,9 @@ resultados: 507
     "Manchester United": "Man United",
     "Tottenham Hotspur": "Tottenham"
    },
-   "fixtures_espn": 21,
+   "fixtures_espn": 20,
    "espn_unmatched": 0,
-   "matches": 21
+   "matches": 20
   },
   "ENG": {
    "name": "Championship",
@@ -202,4 +202,4 @@ resultados: 507
     "Rotherham",
     "Sheffield Weds",
     "Steven
-partidos: 288
+partidos: 255
