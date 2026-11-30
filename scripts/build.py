@@ -528,14 +528,19 @@ def team_form(hist, team, home, k=10):
         if m.get('hc1') is not None and m.get('ac1') is not None:
             c1f, c1a = (m['hc1'], m['ac1']) if home else (m['ac1'], m['hc1'])
         g1 = None if m['h1'] is None or m['a1'] is None else (m['h1'] + m['a1'] > 0)
+        s1 = s2 = r1 = r2 = None
+        if m['h1'] is not None and m['a1'] is not None:
+            gf1, ga1 = (m['h1'], m['a1']) if home else (m['a1'], m['h1'])
+            s1, r1 = gf1 > 0, ga1 > 0
+            s2, r2 = (gf - gf1) > 0, (ga - ga1) > 0
         gt = gf + ga
         ct = None if cf is None else cf + ca
         c1t = None if c1f is None else c1f + c1a
-        rows.append(dict(sc=gf > 0, cn=ga > 0, bt=gf > 0 and ga > 0, o25=gf + ga > 2.5, g1=g1, gf=gf, ga=ga, cf=cf, ca=ca, c1f=c1f, c1a=c1a, ct=ct, c1t=c1t, gt=gt))
+        rows.append(dict(sc=gf > 0, cn=ga > 0, bt=gf > 0 and ga > 0, o25=gf + ga > 2.5, g1=g1, gf=gf, ga=ga, cf=cf, ca=ca, c1f=c1f, c1a=c1a, ct=ct, c1t=c1t, gt=gt, s1=s1, s2=s2, r1=r1, r2=r2))
     out = {'n': len(rows)}
     if len(rows) < 5:
         return out
-    for key in ('sc', 'cn', 'bt', 'o25', 'g1'):
+    for key in ('sc', 'cn', 'bt', 'o25', 'g1', 's1', 's2', 'r1', 'r2'):
         v = [r[key] for r in rows if r[key] is not None]
         if len(v) >= 5:
             out[key] = [sum(1 for x in v if x), len(v)]
