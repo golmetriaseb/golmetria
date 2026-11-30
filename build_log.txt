@@ -1,11 +1,9 @@
- espn GRE Kifisia Kalamata 4 5 1T None None
-corners espn BRA Coritiba Flamengo RJ 2 5 1T 2 1
-corners espn BRA Vitoria Santos 5 6 1T 2 5
-corners espn BRA Corinthians Gremio 4 2 1T 2 1
-corners espn BRA Internacional Bragantino 7 9 1T None None
+al Bragantino 7 9 1T None None
 corners espn BRA Mirassol Athletico-PR 3 4 1T None None
+corners espn BRA Atletico-MG Vasco 10 4 1T None None
 corners espn BRA Botafogo RJ Bahia 7 3 1T 4 1
 corners espn ARG Rosario Central Barracas Central 8 4 1T 2 0
+corners espn ARG Boca Juniors Gimnasia L.P. 7 5 1T 2 1
 corners espn ARG Velez Sarsfield Independiente 7 12 1T 2 7
 corners espn ARG Instituto River Plate 1 4 1T 0 1
 corners espn DNK Lyngby Viborg 10 4 1T None None
@@ -22,6 +20,8 @@ corners espn JPN Shimizu S-Pulse Urawa Reds 3 8 1T None None
 corners espn JPN Kashima Antlers Okayama 10 2 1T None None
 corners espn JPN Vissel Kobe Chiba 3 3 1T None None
 corners espn JPN Kashiwa Reysol Sanfrecce Hiroshima 4 8 1T None None
+corners espn MEX Guadalajara Chivas Pachuca 3 6 1T 1 3
+corners espn MEX Cruz Azul Club Leon 8 3 1T 2 2
 corners espn MEX Atlas Toluca 10 10 1T 4 4
 corners espn MEX Club America Monterrey 4 7 1T 2 4
 corners espn NOR Fredrikstad Aalesund 14 4 1T None None
@@ -52,9 +52,9 @@ corners espn USA Philadelphia Union New England Revolution 5 0 1T 3 0
 corners espn USA FC Cincinnati Nashville SC 4 9 1T 2 4
 corners espn USA Los Angeles FC St. Louis City 3 9 1T None None
 corners espn USA Portland Timbers FC Dallas 4 6 1T 3 2
-resultados: 511
+resultados: 515
 {
- "generated": "2026-11-30T00:15:41.095922+00:00",
+ "generated": "2026-11-30T08:36:20.817054+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -202,4 +202,4 @@ resultados: 511
     "Rotherham",
     "Sheffield Weds",
     "Steven
-partidos: 255
+partidos: 248
