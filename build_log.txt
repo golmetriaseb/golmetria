@@ -1,11 +1,9 @@
-al Bragantino 7 9 1T None None
-corners espn BRA Mirassol Athletico-PR 3 4 1T None None
-corners espn BRA Atletico-MG Vasco 10 4 1T None None
-corners espn BRA Botafogo RJ Bahia 7 3 1T 4 1
+hia 7 3 1T 4 1
 corners espn ARG Rosario Central Barracas Central 8 4 1T 2 0
 corners espn ARG Boca Juniors Gimnasia L.P. 7 5 1T 2 1
 corners espn ARG Velez Sarsfield Independiente 7 12 1T 2 7
 corners espn ARG Instituto River Plate 1 4 1T 0 1
+corners espn DNK Odense Nordsjaelland 5 7 1T None None
 corners espn DNK Lyngby Viborg 10 4 1T None None
 corners espn DNK Randers FC Horsens 6 7 1T None None
 corners espn DNK FC Copenhagen Midtjylland 4 3 1T None None
@@ -24,6 +22,7 @@ corners espn MEX Guadalajara Chivas Pachuca 3 6 1T 1 3
 corners espn MEX Cruz Azul Club Leon 8 3 1T 2 2
 corners espn MEX Atlas Toluca 10 10 1T 4 4
 corners espn MEX Club America Monterrey 4 7 1T 2 4
+corners espn NOR Lillestrom HamKam 8 1 1T None None
 corners espn NOR Fredrikstad Aalesund 14 4 1T None None
 corners espn NOR Start Sarpsborg 08 5 4 1T None None
 corners espn NOR Sandefjord Tromso 4 3 1T None None
@@ -31,6 +30,7 @@ corners espn NOR Brann Kristiansund 8 5 1T None None
 corners espn NOR Viking Valerenga 18 4 1T None None
 corners espn NOR Bodo/Glimt KFUM Oslo 8 5 1T None None
 corners espn NOR Rosenborg Molde 13 0 1T None None
+corners espn RUS Fakel Voronezh Spartak Moscow 4 2 1T None None
 corners espn RUS Orenburg Rodina Moscow 5 3 1T None None
 corners espn RUS FK Rostov Krasnodar 4 2 1T None None
 corners espn RUS Krylya Sovetov Dynamo Moscow 6 2 1T None None
@@ -52,16 +52,16 @@ corners espn USA Philadelphia Union New England Revolution 5 0 1T 3 0
 corners espn USA FC Cincinnati Nashville SC 4 9 1T 2 4
 corners espn USA Los Angeles FC St. Louis City 3 9 1T None None
 corners espn USA Portland Timbers FC Dallas 4 6 1T 3 2
-resultados: 515
+resultados: 537
 {
- "generated": "2026-11-30T08:36:20.817054+00:00",
+ "generated": "2026-11-30T20:44:20.436790+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
-   "hist": 490,
-   "last_result": "2026-11-23",
-   "has_corners": 490,
-   "has_half": 490,
+   "hist": 500,
+   "last_result": "2026-11-29",
+   "has_corners": 500,
+   "has_half": 500,
    "teams": [
     "Arsenal",
     "Aston Villa",
@@ -108,10 +108,10 @@ resultados: 515
   },
   "ENG": {
    "name": "Championship",
-   "hist": 756,
-   "last_result": "2026-11-25",
-   "has_corners": 756,
-   "has_half": 756,
+   "hist": 768,
+   "last_result": "2026-11-29",
+   "has_corners": 768,
+   "has_half": 768,
    "teams": [
     "Birmingham",
     "Blackburn",
@@ -169,10 +169,10 @@ resultados: 515
   },
   "EL1": {
    "name": "League One",
-   "hist": 731,
-   "last_result": "2026-11-24",
-   "has_corners": 731,
-   "has_half": 731,
+   "hist": 743,
+   "last_result": "2026-11-28",
+   "has_corners": 743,
+   "has_half": 743,
    "teams": [
     "AFC Wimbledon",
     "Barnsley",
@@ -202,4 +202,4 @@ resultados: 515
     "Rotherham",
     "Sheffield Weds",
     "Steven
-partidos: 248
+partidos: 252
