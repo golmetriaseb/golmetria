@@ -1,60 +1,48 @@
-hia 7 3 1T 4 1
-corners espn ARG Rosario Central Barracas Central 8 4 1T 2 0
-corners espn ARG Boca Juniors Gimnasia L.P. 7 5 1T 2 1
-corners espn ARG Velez Sarsfield Independiente 7 12 1T 2 7
-corners espn ARG Instituto River Plate 1 4 1T 0 1
-corners espn DNK Odense Nordsjaelland 5 7 1T None None
-corners espn DNK Lyngby Viborg 10 4 1T None None
-corners espn DNK Randers FC Horsens 6 7 1T None None
-corners espn DNK FC Copenhagen Midtjylland 4 3 1T None None
-corners espn DNK Silkeborg Aarhus 3 7 1T None None
-corners espn JPN Mito V-Varen Nagasaki 7 3 1T None None
-corners espn JPN Yokohama F. Marinos FC Tokyo 3 6 1T None None
-corners espn JPN Kawasaki Frontale Gamba Osaka 6 7 1T None None
-corners espn JPN Nagoya Grampus Avispa Fukuoka 7 2 1T None None
+espn historial EPL eventos 440 con córners en historial 440
+espn historial ENG eventos 677 con córners en historial 677
+espn historial EL1 eventos 626 con córners en historial 626
+espn historial SCO eventos 280 con córners en historial 280
+espn historial SC1 eventos 218 con córners en historial 135
+espn historial GB1 eventos 360 con córners en historial 360
+espn historial GER eventos 360 con córners en historial 358
+espn historial SA eventos 460 con córners en historial 460
+espn historial SB eventos 464 con córners en historial 464
+espn historial LL eventos 449 con córners en historial 449
+espn historial LL2 eventos 558 con córners en historial 558
+espn historial L1 eventos 359 con córners en historial 319
+espn historial L2 eventos 351 con córners en historial 350
+espn historial ERE eventos 368 con córners en historial 368
+espn historial BEL eventos 357 con córners en historial 356
+espn historial POR eventos 350 con córners en historial 350
+espn historial TUR eventos 362 con córners en historial 362
+espn historial GRE eventos 285 con córners en historial 115
+espn historial SUI eventos 0 con córners en historial 0
+espn historial BRA eventos 496 con córners en historial 466
+espn historial ARG eventos 600 con córners en historial 559
+espn historial AUT eventos 229 con córners en historial 151
+espn historial DNK eventos 228 con córners en historial 228
+espn historial FIN eventos 0 con córners en historial 0
+espn historial IRL eventos 20 con córners en historial 0
+espn historial JPN eventos 226 con córners en historial 204
+espn historial MEX eventos 269 con córners en historial 269
+espn historial NOR eventos 283 con córners en historial 283
+espn historial POL eventos 0 con córners en historial 0
+espn historial ROU eventos 0 con córners en historial 0
+espn historial RUS eventos 176 con córners en historial 156
+espn historial SWE eventos 280 con córners en historial 280
+espn historial USA eventos 434 con córners en historial 433
+espn historial CHN eventos 275 con córners en historial 275
+espn historial solo ECU partidos 372 con córners 295 con 1T córners 0
+espn historial solo URU partidos 333 con córners 0 con 1T córners 0
 corners espn JPN Machida FC Tokyo 2 6 1T None None
-corners espn JPN Kyoto Cerezo Osaka 2 7 1T None None
-corners espn JPN Shimizu S-Pulse Urawa Reds 3 8 1T None None
-corners espn JPN Kashima Antlers Okayama 10 2 1T None None
-corners espn JPN Vissel Kobe Chiba 3 3 1T None None
-corners espn JPN Kashiwa Reysol Sanfrecce Hiroshima 4 8 1T None None
-corners espn MEX Guadalajara Chivas Pachuca 3 6 1T 1 3
-corners espn MEX Cruz Azul Club Leon 8 3 1T 2 2
-corners espn MEX Atlas Toluca 10 10 1T 4 4
-corners espn MEX Club America Monterrey 4 7 1T 2 4
-corners espn NOR Lillestrom HamKam 8 1 1T None None
-corners espn NOR Fredrikstad Aalesund 14 4 1T None None
-corners espn NOR Start Sarpsborg 08 5 4 1T None None
-corners espn NOR Sandefjord Tromso 4 3 1T None None
-corners espn NOR Brann Kristiansund 8 5 1T None None
-corners espn NOR Viking Valerenga 18 4 1T None None
-corners espn NOR Bodo/Glimt KFUM Oslo 8 5 1T None None
-corners espn NOR Rosenborg Molde 13 0 1T None None
 corners espn RUS Fakel Voronezh Spartak Moscow 4 2 1T None None
 corners espn RUS Orenburg Rodina Moscow 5 3 1T None None
 corners espn RUS FK Rostov Krasnodar 4 2 1T None None
 corners espn RUS Krylya Sovetov Dynamo Moscow 6 2 1T None None
 corners espn RUS Lokomotiv Moscow Dynamo Makhachkala 8 5 1T None None
-corners espn RUS Rubin Kazan Akron Togliatti 7 2 1T None None
-corners espn RUS CSKA Moscow Zenit 5 3 1T None None
-corners espn RUS Baltika Akhmat Grozny 4 3 1T None None
-corners espn SWE Degerfors Orgryte 5 2 1T None None
-corners espn SWE Djurgarden Hacken 2 4 1T None None
-corners espn SWE Halmstad Mjallby 6 2 1T None None
-corners espn SWE Elfsborg GAIS 6 4 1T None None
-corners espn SWE Goteborg Sirius 3 0 1T None None
-corners espn SWE Kalmar AIK 3 0 1T None None
-corners espn SWE Malmo FF Brommapojkarna 7 7 1T None None
-corners espn SWE Vasteras SK Hammarby 2 8 1T None None
-corners espn USA Charlotte Chicago Fire 4 6 1T 3 1
-corners espn USA Houston Dynamo San Jose Earthquakes 6 2 1T 3 1
-corners espn USA Philadelphia Union New England Revolution 5 0 1T 3 0
-corners espn USA FC Cincinnati Nashville SC 4 9 1T 2 4
-corners espn USA Los Angeles FC St. Louis City 3 9 1T None None
-corners espn USA Portland Timbers FC Dallas 4 6 1T 3 2
-resultados: 544
+resultados: 567
 {
- "generated": "2026-11-30T22:35:48.911255+00:00",
+ "generated": "2026-12-01T11:51:36.186879+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -145,7 +133,7 @@ resultados: 544
     "Wrexham"
    ],
    "fav": true,
-   "fixtures_fd": 12,
+   "fixtures_fd": 0,
    "name_map": {
     "West Ham United": "West Ham",
     "Bolton Wanderers": "Bolton",
@@ -163,9 +151,9 @@ resultados: 544
     "Wolverhampton Wanderers": "Wolves",
     "Preston North End": "Preston"
    },
-   "fixtures_espn": 12,
+   "fixtures_espn": 20,
    "espn_unmatched": 0,
-   "matches": 12
+   "matches": 20
   },
   "EL1": {
    "name": "League One",
@@ -201,5 +189,5 @@ resultados: 544
     "Reading",
     "Rotherham",
     "Sheffield Weds",
-    "Steven
-partidos: 244
+    "Stevena
+partidos: 253
