@@ -1,4 +1,4 @@
-espn historial EPL eventos 440 con córners en historial 440
+ers en historial 440
 espn historial ENG eventos 677 con córners en historial 677
 espn historial EL1 eventos 626 con córners en historial 626
 espn historial SCO eventos 280 con córners en historial 280
@@ -34,15 +34,24 @@ espn historial USA eventos 434 con córners en historial 433
 espn historial CHN eventos 275 con córners en historial 275
 espn historial solo ECU partidos 372 con córners 295 con 1T córners 0
 espn historial solo URU partidos 333 con córners 0 con 1T córners 0
-corners espn JPN Machida FC Tokyo 2 6 1T None None
+corners espn EPL Coventry Ipswich 4 7 1T 3 1
+corners espn EL1 Leyton Orient Peterboro 3 2 1T None None
+corners espn EL1 Barnsley Wycombe 7 4 1T None None
+corners espn EL1 Blackpool Luton 3 3 1T None None
+corners espn EL1 Bradford Milton Keynes Dons 8 7 1T None None
+corners espn EL1 Burton Wigan 3 0 1T None None
+corners espn EL1 Cambridge Leicester 5 3 1T None None
+corners espn EL1 Huddersfield Stevenage 5 1 1T None None
+corners espn EL1 Mansfield Stockport 4 2 1T None None
+corners espn EL1 Notts County AFC Wimbledon 4 3 1T None None
+corners espn EL1 Oxford Sheffield Weds 3 7 1T None None
+corners espn EL1 Plymouth Bromley 4 4 1T None None
+corners espn EL1 Reading Doncaster 8 5 1T None None
+corners espn SC1 Dunfermline Arbroath 7 1 1T None None
 corners espn RUS Fakel Voronezh Spartak Moscow 4 2 1T None None
-corners espn RUS Orenburg Rodina Moscow 5 3 1T None None
-corners espn RUS FK Rostov Krasnodar 4 2 1T None None
-corners espn RUS Krylya Sovetov Dynamo Moscow 6 2 1T None None
-corners espn RUS Lokomotiv Moscow Dynamo Makhachkala 8 5 1T None None
-resultados: 567
+resultados: 576
 {
- "generated": "2026-12-01T11:51:36.186879+00:00",
+ "generated": "2026-12-02T10:53:51.663775+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -78,8 +87,6 @@ resultados: 567
    "fav": false,
    "fixtures_fd": 10,
    "name_map": {
-    "Coventry City": "Coventry",
-    "Ipswich Town": "Ipswich",
     "Hull City": "Hull",
     "Nottingham Forest": "Nott'm Forest",
     "Manchester City": "Man City",
@@ -88,11 +95,13 @@ resultados: 567
     "Brighton & Hove Albion": "Brighton",
     "Newcastle United": "Newcastle",
     "Manchester United": "Man United",
-    "Tottenham Hotspur": "Tottenham"
+    "Tottenham Hotspur": "Tottenham",
+    "Ipswich Town": "Ipswich",
+    "Coventry City": "Coventry"
    },
-   "fixtures_espn": 20,
+   "fixtures_espn": 19,
    "espn_unmatched": 0,
-   "matches": 20
+   "matches": 19
   },
   "ENG": {
    "name": "Championship",
@@ -151,9 +160,9 @@ resultados: 567
     "Wolverhampton Wanderers": "Wolves",
     "Preston North End": "Preston"
    },
-   "fixtures_espn": 20,
+   "fixtures_espn": 24,
    "espn_unmatched": 0,
-   "matches": 20
+   "matches": 24
   },
   "EL1": {
    "name": "League One",
@@ -190,4 +199,4 @@ resultados: 567
     "Rotherham",
     "Sheffield Weds",
     "Stevena
-partidos: 253
+partidos: 251
