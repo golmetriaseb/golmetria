@@ -1,5 +1,4 @@
-espn historial EPL eventos 449 con córners en historial 449
-espn historial ENG eventos 677 con córners en historial 677
+historial ENG eventos 677 con córners en historial 677
 espn historial EL1 eventos 638 con córners en historial 638
 espn historial SCO eventos 286 con córners en historial 286
 espn historial SC1 eventos 219 con córners en historial 136
@@ -33,7 +32,8 @@ espn historial SWE eventos 280 con córners en historial 280
 espn historial USA eventos 434 con córners en historial 433
 espn historial CHN eventos 275 con córners en historial 275
 espn historial solo ECU partidos 372 con córners 295 con 1T córners 0
-espn historial solo URU partidos 333 con córners 0 con 1T córners 0
+espn historial solo URU partidos 334 con córners 0 con 1T córners 0
+corners espn EPL Tottenham Fulham 5 1 1T 2 1
 corners espn BRA Athletico-PR Sao Paulo 1 3 1T None None
 corners espn BRA Bahia Atletico-MG 7 4 1T None None
 corners espn BRA Cruzeiro Internacional 4 10 1T 2 8
@@ -44,13 +44,14 @@ corners espn BRA Bragantino Fluminense 8 2 1T None None
 corners espn BRA Remo Corinthians 3 4 1T 2 2
 corners espn BRA Santos Botafogo RJ 4 9 1T 3 6
 corners espn BRA Vasco Vitoria 7 3 1T 6 3
+corners espn MEX Monterrey Guadalajara Chivas 6 5 1T 0 1
 corners espn MEX Toluca Cruz Azul 3 1 1T 0 0
 corners espn USA New England Revolution Philadelphia Union 3 5 1T 2 2
 corners espn USA St. Louis City Los Angeles FC 6 1 1T None None
 corners espn USA San Jose Earthquakes Houston Dynamo 1 5 1T 0 3
-resultados: 601
+resultados: 597
 {
- "generated": "2026-12-03T13:25:56.340552+00:00",
+ "generated": "2026-12-04T08:37:54.722611+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -86,7 +87,6 @@ resultados: 601
    "fav": false,
    "fixtures_fd": 10,
    "name_map": {
-    "Tottenham Hotspur": "Tottenham",
     "AFC Bournemouth": "Bournemouth",
     "Hull City": "Hull",
     "Leeds United": "Leeds",
@@ -96,11 +96,12 @@ resultados: 601
     "Nottingham Forest": "Nott'm Forest",
     "Brighton & Hove Albion": "Brighton",
     "Manchester City": "Man City",
-    "Newcastle United": "Newcastle"
+    "Newcastle United": "Newcastle",
+    "Tottenham Hotspur": "Tottenham"
    },
-   "fixtures_espn": 11,
+   "fixtures_espn": 10,
    "espn_unmatched": 0,
-   "matches": 11
+   "matches": 10
   },
   "ENG": {
    "name": "Championship",
@@ -159,9 +160,9 @@ resultados: 601
     "Wolverhampton Wanderers": "Wolves",
     "Preston North End": "Preston"
    },
-   "fixtures_espn": 24,
+   "fixtures_espn": 25,
    "espn_unmatched": 0,
-   "matches": 24
+   "matches": 25
   },
   "EL1": {
    "name": "League One",
@@ -198,4 +199,4 @@ resultados: 601
     "Rotherham",
     "Sheffield Weds",
     "Stevena
-partidos: 225
+partidos: 240
