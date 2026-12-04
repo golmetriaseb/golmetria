@@ -1,4 +1,5 @@
-historial ENG eventos 677 con córners en historial 677
+espn historial EPL eventos 450 con córners en historial 450
+espn historial ENG eventos 677 con córners en historial 677
 espn historial EL1 eventos 638 con córners en historial 638
 espn historial SCO eventos 286 con córners en historial 286
 espn historial SC1 eventos 219 con córners en historial 136
@@ -23,7 +24,7 @@ espn historial DNK eventos 228 con córners en historial 228
 espn historial FIN eventos 0 con córners en historial 0
 espn historial IRL eventos 20 con córners en historial 0
 espn historial JPN eventos 226 con córners en historial 204
-espn historial MEX eventos 269 con córners en historial 269
+espn historial MEX eventos 270 con córners en historial 270
 espn historial NOR eventos 283 con córners en historial 283
 espn historial POL eventos 0 con córners en historial 0
 espn historial ROU eventos 0 con córners en historial 0
@@ -33,32 +34,17 @@ espn historial USA eventos 434 con córners en historial 433
 espn historial CHN eventos 275 con córners en historial 275
 espn historial solo ECU partidos 372 con córners 295 con 1T córners 0
 espn historial solo URU partidos 334 con córners 0 con 1T córners 0
-corners espn EPL Tottenham Fulham 5 1 1T 2 1
-corners espn BRA Athletico-PR Sao Paulo 1 3 1T None None
-corners espn BRA Bahia Atletico-MG 7 4 1T None None
-corners espn BRA Cruzeiro Internacional 4 10 1T 2 8
-corners espn BRA Flamengo RJ Chapecoense-SC 14 0 1T 8 0
-corners espn BRA Gremio Mirassol 5 0 1T 1 0
-corners espn BRA Palmeiras Coritiba 9 2 1T 5 1
-corners espn BRA Bragantino Fluminense 8 2 1T None None
-corners espn BRA Remo Corinthians 3 4 1T 2 2
-corners espn BRA Santos Botafogo RJ 4 9 1T 3 6
-corners espn BRA Vasco Vitoria 7 3 1T 6 3
-corners espn MEX Monterrey Guadalajara Chivas 6 5 1T 0 1
-corners espn MEX Toluca Cruz Azul 3 1 1T 0 0
-corners espn USA New England Revolution Philadelphia Union 3 5 1T 2 2
-corners espn USA St. Louis City Los Angeles FC 6 1 1T None None
-corners espn USA San Jose Earthquakes Houston Dynamo 1 5 1T 0 3
-resultados: 597
+corners espn JPN FC Tokyo Kawasaki Frontale 8 7 1T None None
+resultados: 598
 {
- "generated": "2026-12-04T08:37:54.722611+00:00",
+ "generated": "2026-12-04T17:58:16.644982+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
-   "hist": 509,
-   "last_result": "2026-12-02",
-   "has_corners": 509,
-   "has_half": 509,
+   "hist": 510,
+   "last_result": "2026-12-03",
+   "has_corners": 510,
+   "has_half": 510,
    "teams": [
     "Arsenal",
     "Aston Villa",
@@ -142,7 +128,7 @@ resultados: 597
     "Wrexham"
    ],
    "fav": true,
-   "fixtures_fd": 0,
+   "fixtures_fd": 12,
    "name_map": {
     "West Ham United": "West Ham",
     "Bolton Wanderers": "Bolton",
@@ -198,5 +184,5 @@ resultados: 597
     "Reading",
     "Rotherham",
     "Sheffield Weds",
-    "Stevena
-partidos: 240
+    "Steven
+partidos: 264
