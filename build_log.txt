@@ -1,8 +1,4 @@
-espn historial EPL eventos 450 con córners en historial 450
-espn historial ENG eventos 677 con córners en historial 677
-espn historial EL1 eventos 638 con córners en historial 638
-espn historial SCO eventos 286 con córners en historial 286
-espn historial SC1 eventos 219 con córners en historial 136
+n historial 136
 espn historial GB1 eventos 360 con córners en historial 360
 espn historial GER eventos 360 con córners en historial 358
 espn historial SA eventos 460 con córners en historial 460
@@ -34,10 +30,30 @@ espn historial USA eventos 434 con córners en historial 433
 espn historial CHN eventos 275 con córners en historial 275
 espn historial solo ECU partidos 372 con córners 295 con 1T córners 0
 espn historial solo URU partidos 334 con córners 0 con 1T córners 0
+corners espn ENG Sheffield United West Ham 1 7 1T 0 3
+corners espn SC1 Livingston Raith Rvs 4 1 1T None None
+corners espn GB1 Bayern Munich Paderborn 7 4 1T 2 1
+corners espn GER Bielefeld Dresden 8 1 1T None None
+corners espn GER Cottbus Osnabruck 5 9 1T None None
+corners espn SA Bologna Roma 3 10 1T 2 3
+corners espn SB Pisa Sampdoria 13 6 1T None None
+corners espn LL Alaves Espanol 9 7 1T 5 4
+corners espn L1 Toulouse Paris FC 5 8 1T 0 5
+corners espn L2 Annecy Laval 3 5 1T None None
+corners espn L2 Boulogne Pau FC 3 2 1T None None
+corners espn L2 Clermont Metz 3 4 1T None None
+corners espn L2 Dijon Sochaux 11 0 1T None None
+corners espn L2 Grenoble Guingamp 5 6 1T None None
+corners espn L2 Montpellier Nantes 10 1 1T None None
+corners espn ERE Telstar Groningen 3 5 1T 2 1
+corners espn POR Sp Lisbon Maritimo 6 5 1T None None
+corners espn TUR Galatasaray Rizespor 7 5 1T None None
 corners espn JPN FC Tokyo Kawasaki Frontale 8 7 1T None None
-resultados: 598
+corners espn NOR Molde Viking 7 4 1T None None
+corners espn RUS Dynamo Makhachkala Krylya Sovetov 7 3 1T None None
+resultados: 587
 {
- "generated": "2026-12-04T17:58:16.644982+00:00",
+ "generated": "2026-12-05T00:58:36.947080+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -85,9 +101,9 @@ resultados: 598
     "Newcastle United": "Newcastle",
     "Tottenham Hotspur": "Tottenham"
    },
-   "fixtures_espn": 10,
+   "fixtures_espn": 14,
    "espn_unmatched": 0,
-   "matches": 10
+   "matches": 14
   },
   "ENG": {
    "name": "Championship",
@@ -130,7 +146,6 @@ resultados: 598
    "fav": true,
    "fixtures_fd": 12,
    "name_map": {
-    "West Ham United": "West Ham",
     "Bolton Wanderers": "Bolton",
     "Blackburn Rovers": "Blackburn",
     "Swansea City": "Swansea",
@@ -144,11 +159,12 @@ resultados: 598
     "Stoke City": "Stoke",
     "Queens Park Rangers": "QPR",
     "Wolverhampton Wanderers": "Wolves",
-    "Preston North End": "Preston"
+    "Preston North End": "Preston",
+    "West Ham United": "West Ham"
    },
-   "fixtures_espn": 25,
+   "fixtures_espn": 34,
    "espn_unmatched": 0,
-   "matches": 25
+   "matches": 34
   },
   "EL1": {
    "name": "League One",
@@ -185,4 +201,4 @@ resultados: 598
     "Rotherham",
     "Sheffield Weds",
     "Steven
-partidos: 264
+partidos: 325
