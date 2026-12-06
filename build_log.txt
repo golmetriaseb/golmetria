@@ -1,8 +1,4 @@
-spn SA Napoli Lecce 12 3 1T 1 3
-corners espn SA Bologna Roma 3 10 1T 2 3
-corners espn SB Cesena Carrarese 7 5 1T None None
-corners espn SB Mantova Ascoli 8 4 1T None None
-corners espn SB Modena Arezzo 7 3 1T None None
+s espn SB Modena Arezzo 7 3 1T None None
 corners espn SB Padova Vicenza 4 5 1T None None
 corners espn SB Juve Stabia Benevento 5 3 1T None None
 corners espn SB Pisa Sampdoria 13 6 1T None None
@@ -43,12 +39,14 @@ corners espn TUR Amedspor Alanyaspor 9 2 1T None None
 corners espn TUR Buyuksehyr Fenerbahce 5 9 1T None None
 corners espn TUR Galatasaray Rizespor 7 5 1T None None
 corners espn DNK Aarhus Randers FC 9 3 1T None None
+corners espn JPN Sanfrecce Hiroshima Vissel Kobe 14 1 1T None None
 corners espn JPN FC Tokyo Kyoto 5 4 1T None None
 corners espn JPN Urawa Reds Nagoya Grampus 10 4 1T None None
 corners espn JPN Cerezo Osaka Mito 5 3 1T None None
 corners espn JPN V-Varen Nagasaki Shimizu S-Pulse 8 6 1T None None
 corners espn JPN FC Tokyo Kawasaki Frontale 8 7 1T None None
 corners espn JPN Chiba Kashima Antlers 4 4 1T None None
+corners espn MEX Cruz Azul Toluca 1 2 1T 1 1
 corners espn NOR Aalesund Bodo/Glimt 2 7 1T None None
 corners espn NOR Valerenga Rosenborg 8 5 1T None None
 corners espn NOR Molde Viking 7 4 1T None None
@@ -57,9 +55,10 @@ corners espn RUS Rodina Moscow CSKA Moscow 4 4 1T None None
 corners espn RUS Zenit Baltika 4 4 1T None None
 corners espn RUS Akhmat Grozny Lokomotiv Moscow 7 4 1T None None
 corners espn RUS Dynamo Makhachkala Krylya Sovetov 7 3 1T None None
-resultados: 547
+corners espn USA New England Revolution Columbus Crew 1 6 1T 0 4
+resultados: 550
 {
- "generated": "2026-12-06T00:05:14.207540+00:00",
+ "generated": "2026-12-06T07:33:02.308684+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -208,4 +207,4 @@ resultados: 547
     "Stevenage",
     "Stockport",
   
-partidos: 308
+partidos: 306
