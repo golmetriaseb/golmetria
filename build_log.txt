@@ -1,4 +1,5 @@
-icao Academico Viseu 4 2 1T 2 0
+POR Estoril Guimaraes 5 7 1T 1 4
+corners espn POR Famalicao Academico Viseu 4 2 1T 2 0
 corners espn POR Nacional Benfica 2 4 1T None None
 corners espn POR Santa Clara Porto 5 12 1T 2 6
 corners espn POR Sp Braga Arouca 7 3 1T 6 0
@@ -51,10 +52,9 @@ corners espn RUS Dynamo Makhachkala Krylya Sovetov 7 3 1T None None
 corners espn USA Charlotte FC Cincinnati 3 4 1T 0 2
 corners espn USA FC Dallas St. Louis City 2 6 1T 0 0
 corners espn USA New England Revolution Columbus Crew 1 6 1T 0 4
-corners espn ECU Barcelona SC Macará 6 2 1T None None
-resultados: 618
+resultados: 633
 {
- "generated": "2026-12-06T23:22:35.614062+00:00",
+ "generated": "2026-12-06T23:30:32.357031+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -205,4 +205,4 @@ resultados: 618
     "Wycombe"
    ],
    "fav":
-partidos: 230
+partidos: 234
