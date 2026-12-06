@@ -1,8 +1,4 @@
-Le Mans 5 1 1T 3 1
-corners espn L1 Strasbourg Lorient 10 3 1T 3 3
-corners espn L1 Toulouse Paris FC 5 8 1T 0 5
-corners espn L2 Dunkerque Red Star 1 5 1T None None
-corners espn L2 St Etienne Nancy 5 2 1T None None
+spn L2 St Etienne Nancy 5 2 1T None None
 corners espn L2 Annecy Laval 3 5 1T None None
 corners espn L2 Boulogne Pau FC 3 2 1T None None
 corners espn L2 Clermont Metz 3 4 1T None None
@@ -29,8 +25,10 @@ corners espn TUR Amedspor Alanyaspor 9 2 1T None None
 corners espn TUR Buyuksehyr Fenerbahce 5 9 1T None None
 corners espn TUR Galatasaray Rizespor 7 5 1T None None
 corners espn GRE Kalamata Levadeiakos 2 9 1T None None
+corners espn GRE Asteras Tripolis Kifisia 5 4 1T None None
 corners espn DNK Midtjylland Silkeborg 7 3 1T None None
 corners espn DNK Nordsjaelland Lyngby 6 5 1T None None
+corners espn DNK Brondby Odense 11 4 1T None None
 corners espn DNK Aarhus Randers FC 9 3 1T None None
 corners espn JPN Sanfrecce Hiroshima Vissel Kobe 14 1 1T None None
 corners espn JPN Gamba Osaka Yokohama F. Marinos 5 6 1T None None
@@ -48,15 +46,16 @@ corners espn NOR Aalesund Bodo/Glimt 2 7 1T None None
 corners espn NOR Valerenga Rosenborg 8 5 1T None None
 corners espn NOR Molde Viking 7 4 1T None None
 corners espn RUS Fakel Voronezh FK Rostov 4 3 1T None None
+corners espn RUS Spartak Moscow Dynamo Moscow 9 6 1T None None
 corners espn RUS Akron Togliatti Orenburg 5 5 1T None None
 corners espn RUS Rodina Moscow CSKA Moscow 4 4 1T None None
 corners espn RUS Zenit Baltika 4 4 1T None None
 corners espn RUS Akhmat Grozny Lokomotiv Moscow 7 4 1T None None
 corners espn RUS Dynamo Makhachkala Krylya Sovetov 7 3 1T None None
 corners espn USA New England Revolution Columbus Crew 1 6 1T 0 4
-resultados: 573
+resultados: 585
 {
- "generated": "2026-12-06T15:37:19.229178+00:00",
+ "generated": "2026-12-06T17:09:28.866552+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -92,9 +91,9 @@ resultados: 573
    "fav": false,
    "fixtures_fd": 10,
    "name_map": {
-    "Newcastle United": "Newcastle",
     "Tottenham Hotspur": "Tottenham",
     "Ipswich Town": "Ipswich",
+    "Newcastle United": "Newcastle",
     "Leeds United": "Leeds",
     "Manchester City": "Man City",
     "AFC Bournemouth": "Bournemouth",
@@ -103,9 +102,9 @@ resultados: 573
     "Coventry City": "Coventry",
     "Manchester United": "Man United"
    },
-   "fixtures_espn": 12,
+   "fixtures_espn": 10,
    "espn_unmatched": 0,
-   "matches": 12
+   "matches": 10
   },
   "ENG": {
    "name": "Championship",
@@ -205,4 +204,4 @@ resultados: 573
     "Stevenage",
     "Stockport",
   
-partidos: 293
+partidos: 271
