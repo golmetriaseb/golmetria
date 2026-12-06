@@ -1,18 +1,4 @@
-s espn SB Modena Arezzo 7 3 1T None None
-corners espn SB Padova Vicenza 4 5 1T None None
-corners espn SB Juve Stabia Benevento 5 3 1T None None
-corners espn SB Pisa Sampdoria 13 6 1T None None
-corners espn LL Santander La Coruna 7 11 1T 2 4
-corners espn LL Vallecano Levante 10 6 1T 2 3
-corners espn LL Villarreal Sociedad 8 6 1T 5 5
-corners espn LL Barcelona Celta 2 3 1T 2 1
-corners espn LL Alaves Espanol 9 7 1T 5 4
-corners espn LL2 Sociedad B Leganes 5 4 1T None None
-corners espn LL2 Sabadell Eibar 10 3 1T None None
-corners espn LL2 Andorra Oviedo 7 8 1T None None
-corners espn LL2 Tenerife Eldense 5 5 1T None None
-corners espn L1 Lille Auxerre 9 3 1T 3 1
-corners espn L1 Monaco Angers 9 1 1T 6 1
+ners espn L1 Monaco Angers 9 1 1T 6 1
 corners espn L1 Lens Le Havre 9 4 1T 3 2
 corners espn L1 Paris FC Le Mans 5 1 1T 3 1
 corners espn L1 Strasbourg Lorient 10 3 1T 3 3
@@ -25,6 +11,8 @@ corners espn L2 Clermont Metz 3 4 1T None None
 corners espn L2 Dijon Sochaux 11 0 1T None None
 corners espn L2 Grenoble Guingamp 5 6 1T None None
 corners espn L2 Montpellier Nantes 10 1 1T None None
+corners espn ERE Heerenveen Cambuur 8 9 1T 5 3
+corners espn ERE Ajax Utrecht 11 3 1T 4 0
 corners espn ERE Willem II Feyenoord 2 7 1T 2 0
 corners espn ERE Sparta Rotterdam Nijmegen 3 5 1T 1 1
 corners espn ERE AZ Alkmaar PSV Eindhoven 6 5 1T 3 2
@@ -34,12 +22,21 @@ corners espn POR Nacional Benfica 2 4 1T None None
 corners espn POR Santa Clara Porto 5 12 1T 2 6
 corners espn POR Sp Braga Arouca 7 3 1T 6 0
 corners espn POR Sp Lisbon Maritimo 6 5 1T None None
+corners espn TUR Erzurumspor Kocaelispor 5 6 1T None None
+corners espn TUR Besiktas Samsunspor 11 2 1T None None
+corners espn TUR Genclerbirligi Eyupspor 10 4 1T None None
 corners espn TUR Konyaspor Gaziantep 3 8 1T None None
 corners espn TUR Amedspor Alanyaspor 9 2 1T None None
 corners espn TUR Buyuksehyr Fenerbahce 5 9 1T None None
 corners espn TUR Galatasaray Rizespor 7 5 1T None None
+corners espn GRE Kalamata Levadeiakos 2 9 1T None None
+corners espn DNK Midtjylland Silkeborg 7 3 1T None None
+corners espn DNK Nordsjaelland Lyngby 6 5 1T None None
 corners espn DNK Aarhus Randers FC 9 3 1T None None
 corners espn JPN Sanfrecce Hiroshima Vissel Kobe 14 1 1T None None
+corners espn JPN Gamba Osaka Yokohama F. Marinos 5 6 1T None None
+corners espn JPN Kashiwa Reysol Avispa Fukuoka 5 3 1T None None
+corners espn JPN Machida Okayama 9 4 1T None None
 corners espn JPN FC Tokyo Kyoto 5 4 1T None None
 corners espn JPN Urawa Reds Nagoya Grampus 10 4 1T None None
 corners espn JPN Cerezo Osaka Mito 5 3 1T None None
@@ -50,15 +47,16 @@ corners espn MEX Cruz Azul Toluca 1 2 1T 1 1
 corners espn NOR Aalesund Bodo/Glimt 2 7 1T None None
 corners espn NOR Valerenga Rosenborg 8 5 1T None None
 corners espn NOR Molde Viking 7 4 1T None None
+corners espn RUS Fakel Voronezh FK Rostov 4 3 1T None None
 corners espn RUS Akron Togliatti Orenburg 5 5 1T None None
 corners espn RUS Rodina Moscow CSKA Moscow 4 4 1T None None
 corners espn RUS Zenit Baltika 4 4 1T None None
 corners espn RUS Akhmat Grozny Lokomotiv Moscow 7 4 1T None None
 corners espn RUS Dynamo Makhachkala Krylya Sovetov 7 3 1T None None
 corners espn USA New England Revolution Columbus Crew 1 6 1T 0 4
-resultados: 550
+resultados: 571
 {
- "generated": "2026-12-06T07:33:02.308684+00:00",
+ "generated": "2026-12-06T15:27:58.469367+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -150,7 +148,6 @@ resultados: 550
    "fav": true,
    "fixtures_fd": 12,
    "name_map": {
-    "Preston North End": "Preston",
     "Blackburn Rovers": "Blackburn",
     "Norwich City": "Norwich",
     "Queens Park Rangers": "QPR",
@@ -164,11 +161,12 @@ resultados: 550
     "West Ham United": "West Ham",
     "Derby County": "Derby",
     "Lincoln City": "Lincoln",
-    "Stoke City": "Stoke"
+    "Stoke City": "Stoke",
+    "Preston North End": "Preston"
    },
-   "fixtures_espn": 25,
+   "fixtures_espn": 24,
    "espn_unmatched": 0,
-   "matches": 25
+   "matches": 24
   },
   "EL1": {
    "name": "League One",
@@ -207,4 +205,4 @@ resultados: 550
     "Stevenage",
     "Stockport",
   
-partidos: 306
+partidos: 297
