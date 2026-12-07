@@ -1,10 +1,8 @@
-ners espn POR Estrela Gil Vicente 1 7 1T 1 2
-corners espn POR Rio Ave Casa Pia 0 4 1T 0 2
-corners espn POR Estoril Guimaraes 5 7 1T 1 4
-corners espn POR Famalicao Academico Viseu 4 2 1T 2 0
+ao Academico Viseu 4 2 1T 2 0
 corners espn POR Nacional Benfica 2 4 1T None None
 corners espn POR Santa Clara Porto 5 12 1T 2 6
 corners espn POR Sp Braga Arouca 7 3 1T 6 0
+corners espn TUR Kasimpasa Goztep 2 5 1T None None
 corners espn TUR Erzurumspor Kocaelispor 5 6 1T None None
 corners espn TUR Besiktas Samsunspor 11 2 1T None None
 corners espn TUR Genclerbirligi Eyupspor 10 4 1T None None
@@ -12,6 +10,7 @@ corners espn TUR Trabzonspor Corum 3 3 1T None None
 corners espn TUR Konyaspor Gaziantep 3 8 1T None None
 corners espn TUR Amedspor Alanyaspor 9 2 1T None None
 corners espn TUR Buyuksehyr Fenerbahce 5 9 1T None None
+corners espn GRE Panetolikos Atromitos 4 4 1T None None
 corners espn GRE Kalamata Levadeiakos 2 9 1T None None
 corners espn GRE Asteras Tripolis Kifisia 5 4 1T None None
 corners espn GRE Panathinaikos Aris 7 5 1T None None
@@ -19,6 +18,7 @@ corners espn GRE OFI Crete Iraklis 3 5 1T None None
 corners espn GRE PAOK Volos NFC 7 2 1T None None
 corners espn ARG River Plate Independiente 4 2 1T 2 1
 corners espn ARG Rosario Central Boca Juniors 1 7 1T 1 5
+corners espn DNK Viborg Sonderjyske 6 5 1T None None
 corners espn DNK Midtjylland Silkeborg 7 3 1T None None
 corners espn DNK Nordsjaelland Lyngby 6 5 1T None None
 corners espn DNK Brondby Odense 11 4 1T None None
@@ -52,9 +52,9 @@ corners espn USA Charlotte FC Cincinnati 3 4 1T 0 2
 corners espn USA FC Dallas St. Louis City 2 6 1T 0 0
 corners espn USA Vancouver Whitecaps San Jose Earthquakes 6 2 1T 3 1
 corners espn USA New England Revolution Columbus Crew 1 6 1T 0 4
-resultados: 536
+resultados: 561
 {
- "generated": "2026-12-07T08:11:32.621431+00:00",
+ "generated": "2026-12-07T19:47:14.125532+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -202,4 +202,4 @@ resultados: 536
     "Rotherham",
     "Sheffield Weds",
     "Steven
-partidos: 238
+partidos: 248
