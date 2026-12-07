@@ -52,9 +52,9 @@ corners espn USA Charlotte FC Cincinnati 3 4 1T 0 2
 corners espn USA FC Dallas St. Louis City 2 6 1T 0 0
 corners espn USA Vancouver Whitecaps San Jose Earthquakes 6 2 1T 3 1
 corners espn USA New England Revolution Columbus Crew 1 6 1T 0 4
-resultados: 561
+resultados: 565
 {
- "generated": "2026-12-07T19:55:42.012824+00:00",
+ "generated": "2026-12-07T21:53:45.845921+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -202,4 +202,4 @@ resultados: 561
     "Rotherham",
     "Sheffield Weds",
     "Steven
-partidos: 248
+partidos: 241
