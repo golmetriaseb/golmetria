@@ -54,7 +54,7 @@ corners espn USA Vancouver Whitecaps San Jose Earthquakes 6 2 1T 3 1
 corners espn USA New England Revolution Columbus Crew 1 6 1T 0 4
 resultados: 561
 {
- "generated": "2026-12-07T19:47:14.125532+00:00",
+ "generated": "2026-12-07T19:55:42.012824+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
