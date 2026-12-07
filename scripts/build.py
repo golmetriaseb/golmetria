@@ -43,6 +43,7 @@ LEAGUES = [dict(code=c, name=n, kind='main', div=d, espn=e, fav=c in FAV) for c,
 LEAGUES.append(dict(code='ECU', name='LigaPro (Ecuador)', kind='espn', espn='ecu.1', fav=True))   # sin datos en football-data: todo sale de ESPN
 LEAGUES.append(dict(code='URU', name='Primera División (Uruguay)', kind='espn', espn='uru.1', fav=False))   # solo ESPN: goles y 1er tiempo; sin córners
 LEAGUES.append(dict(code='COL', name='Liga BetPlay (Colombia)', kind='espn', espn='col.1', fav=False))   # solo ESPN: goles, córners y minutos
+LEAGUES.append(dict(code='KSA', name='Saudi Pro League (Arabia Saudita)', kind='espn', espn='ksa.1', fav=False))   # solo ESPN
 status = {'generated': NOW.isoformat(), 'leagues': {}, 'errors': []}
 
 def log(*a):
