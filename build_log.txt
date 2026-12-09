@@ -34,19 +34,24 @@ espn historial USA eventos 437 con córners en historial 436
 espn historial CHN eventos 275 con córners en historial 275
 espn historial solo ECU partidos 378 con córners 301 con 1T córners 0
 espn historial solo URU partidos 335 con córners 0 con 1T córners 0
-espn historial solo COL partidos 461 con córners 461 con 1T córners 419
-espn historial solo KSA partidos 303 con córners 293 con 1T córners 0
+espn historial solo COL partidos 463 con córners 463 con 1T córners 421
+espn historial solo KSA partidos 367 con córners 357 con 1T córners 0
+corners espn ENG Blackburn Norwich 6 1 1T 0 1
+corners espn ENG Millwall Sheffield United 5 9 1T 0 3
+corners espn ENG QPR Wolves 7 5 1T 4 1
+corners espn ENG Swansea Bolton 14 3 1T 4 0
+corners espn ENG West Brom Cardiff 6 9 1T 1 7
+corners espn ENG Wrexham Charlton 7 3 1T 1 1
+corners espn ENG Birmingham Watford 0 3 1T 0 2
+corners espn ENG West Ham Middlesbrough 6 2 1T 5 0
 corners espn SB Benevento Padova 6 5 1T None None
 corners espn SB Carrarese Pisa 6 4 1T None None
 corners espn SB Vicenza Mantova 4 6 1T None None
 corners espn SB Ascoli Juve Stabia 9 3 1T None None
 corners espn SB Sampdoria Modena 6 6 1T None None
-corners espn RUS Fakel Voronezh FK Rostov 4 3 1T None None
-corners espn RUS Spartak Moscow Dynamo Moscow 9 6 1T None None
-corners espn RUS Krasnodar Rubin Kazan 1 3 1T None None
-resultados: 591
+resultados: 574
 {
- "generated": "2026-12-08T20:27:11.408988+00:00",
+ "generated": "2026-12-09T05:46:17.236730+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -139,25 +144,25 @@ resultados: 591
    "fav": true,
    "fixtures_fd": 12,
    "name_map": {
-    "Blackburn Rovers": "Blackburn",
-    "Norwich City": "Norwich",
-    "Queens Park Rangers": "QPR",
-    "Wolverhampton Wanderers": "Wolves",
-    "Swansea City": "Swansea",
-    "Bolton Wanderers": "Bolton",
-    "West Bromwich Albion": "West Brom",
-    "Cardiff City": "Cardiff",
-    "Charlton Athletic": "Charlton",
-    "Birmingham City": "Birmingham",
-    "West Ham United": "West Ham",
     "Derby County": "Derby",
     "Lincoln City": "Lincoln",
     "Stoke City": "Stoke",
-    "Preston North End": "Preston"
+    "Preston North End": "Preston",
+    "Bolton Wanderers": "Bolton",
+    "Queens Park Rangers": "QPR",
+    "West Bromwich Albion": "West Brom",
+    "Blackburn Rovers": "Blackburn",
+    "Cardiff City": "Cardiff",
+    "Charlton Athletic": "Charlton",
+    "Swansea City": "Swansea",
+    "Birmingham City": "Birmingham",
+    "West Ham United": "West Ham",
+    "Wolverhampton Wanderers": "Wolves",
+    "Norwich City": "Norwich"
    },
-   "fixtures_espn": 24,
+   "fixtures_espn": 16,
    "espn_unmatched": 0,
-   "matches": 24
+   "matches": 16
   },
   "EL1": {
    "name": "League One",
@@ -194,4 +199,4 @@ resultados: 591
     "Rotherham",
     "Sheffield Weds",
     "Stevena
-partidos: 238
+partidos: 233
