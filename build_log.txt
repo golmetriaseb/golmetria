@@ -1,8 +1,4 @@
-espn historial EPL eventos 460 con córners en historial 460
-espn historial ENG eventos 689 con córners en historial 689
-espn historial EL1 eventos 639 con córners en historial 639
-espn historial SCO eventos 292 con córners en historial 292
-espn historial SC1 eventos 224 con córners en historial 141
+istorial 141
 espn historial GB1 eventos 369 con córners en historial 369
 espn historial GER eventos 369 con córners en historial 367
 espn historial SA eventos 470 con córners en historial 470
@@ -44,14 +40,20 @@ corners espn ENG West Brom Cardiff 6 9 1T 1 7
 corners espn ENG Wrexham Charlton 7 3 1T 1 1
 corners espn ENG Birmingham Watford 0 3 1T 0 2
 corners espn ENG West Ham Middlesbrough 6 2 1T 5 0
+corners espn SB Verona Avellino 8 7 1T None None
+corners espn SB Arezzo Cesena 9 4 1T None None
+corners espn SB Catanzaro Virtus Entella 3 1 1T None None
+corners espn SB Empoli Sudtirol 9 2 1T None None
+corners espn SB Palermo Cremonese 2 4 1T None None
 corners espn SB Benevento Padova 6 5 1T None None
 corners espn SB Carrarese Pisa 6 4 1T None None
 corners espn SB Vicenza Mantova 4 6 1T None None
 corners espn SB Ascoli Juve Stabia 9 3 1T None None
 corners espn SB Sampdoria Modena 6 6 1T None None
-resultados: 574
+corners espn LL Vallecano Ath Bilbao 3 7 1T 2 3
+resultados: 580
 {
- "generated": "2026-12-09T05:46:17.236730+00:00",
+ "generated": "2026-12-09T20:58:41.323424+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -199,4 +201,4 @@ resultados: 574
     "Rotherham",
     "Sheffield Weds",
     "Stevena
-partidos: 233
+partidos: 232
