@@ -1,10 +1,14 @@
-istorial 141
+espn historial EPL eventos 460 con córners en historial 460
+espn historial ENG eventos 701 con córners en historial 701
+espn historial EL1 eventos 639 con córners en historial 639
+espn historial SCO eventos 292 con córners en historial 292
+espn historial SC1 eventos 224 con córners en historial 141
 espn historial GB1 eventos 369 con córners en historial 369
 espn historial GER eventos 369 con córners en historial 367
 espn historial SA eventos 470 con córners en historial 470
-espn historial SB eventos 474 con córners en historial 474
+espn historial SB eventos 484 con córners en historial 484
 espn historial LL eventos 461 con córners en historial 461
-espn historial LL2 eventos 569 con córners en historial 569
+espn historial LL2 eventos 572 con córners en historial 572
 espn historial L1 eventos 368 con córners en historial 327
 espn historial L2 eventos 360 con córners en historial 359
 espn historial ERE eventos 376 con córners en historial 376
@@ -30,30 +34,12 @@ espn historial USA eventos 437 con córners en historial 436
 espn historial CHN eventos 275 con córners en historial 275
 espn historial solo ECU partidos 378 con córners 301 con 1T córners 0
 espn historial solo URU partidos 335 con córners 0 con 1T córners 0
-espn historial solo COL partidos 463 con córners 463 con 1T córners 421
+espn historial solo COL partidos 465 con córners 465 con 1T córners 423
 espn historial solo KSA partidos 367 con córners 357 con 1T córners 0
-corners espn ENG Blackburn Norwich 6 1 1T 0 1
-corners espn ENG Millwall Sheffield United 5 9 1T 0 3
-corners espn ENG QPR Wolves 7 5 1T 4 1
-corners espn ENG Swansea Bolton 14 3 1T 4 0
-corners espn ENG West Brom Cardiff 6 9 1T 1 7
-corners espn ENG Wrexham Charlton 7 3 1T 1 1
-corners espn ENG Birmingham Watford 0 3 1T 0 2
-corners espn ENG West Ham Middlesbrough 6 2 1T 5 0
-corners espn SB Verona Avellino 8 7 1T None None
-corners espn SB Arezzo Cesena 9 4 1T None None
-corners espn SB Catanzaro Virtus Entella 3 1 1T None None
-corners espn SB Empoli Sudtirol 9 2 1T None None
-corners espn SB Palermo Cremonese 2 4 1T None None
-corners espn SB Benevento Padova 6 5 1T None None
-corners espn SB Carrarese Pisa 6 4 1T None None
-corners espn SB Vicenza Mantova 4 6 1T None None
-corners espn SB Ascoli Juve Stabia 9 3 1T None None
-corners espn SB Sampdoria Modena 6 6 1T None None
 corners espn LL Vallecano Ath Bilbao 3 7 1T 2 3
-resultados: 580
+resultados: 570
 {
- "generated": "2026-12-09T20:58:41.323424+00:00",
+ "generated": "2026-12-10T09:38:05.114634+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -107,10 +93,10 @@ resultados: 580
   },
   "ENG": {
    "name": "Championship",
-   "hist": 780,
-   "last_result": "2026-12-06",
-   "has_corners": 780,
-   "has_half": 780,
+   "hist": 792,
+   "last_result": "2026-12-09",
+   "has_corners": 792,
+   "has_half": 792,
    "teams": [
     "Birmingham",
     "Blackburn",
@@ -146,25 +132,25 @@ resultados: 580
    "fav": true,
    "fixtures_fd": 12,
    "name_map": {
-    "Derby County": "Derby",
-    "Lincoln City": "Lincoln",
-    "Stoke City": "Stoke",
-    "Preston North End": "Preston",
     "Bolton Wanderers": "Bolton",
+    "Preston North End": "Preston",
     "Queens Park Rangers": "QPR",
+    "Stoke City": "Stoke",
     "West Bromwich Albion": "West Brom",
     "Blackburn Rovers": "Blackburn",
+    "Derby County": "Derby",
     "Cardiff City": "Cardiff",
     "Charlton Athletic": "Charlton",
     "Swansea City": "Swansea",
     "Birmingham City": "Birmingham",
     "West Ham United": "West Ham",
     "Wolverhampton Wanderers": "Wolves",
+    "Lincoln City": "Lincoln",
     "Norwich City": "Norwich"
    },
-   "fixtures_espn": 16,
+   "fixtures_espn": 12,
    "espn_unmatched": 0,
-   "matches": 16
+   "matches": 12
   },
   "EL1": {
    "name": "League One",
@@ -201,4 +187,4 @@ resultados: 580
     "Rotherham",
     "Sheffield Weds",
     "Stevena
-partidos: 232
+partidos: 220
