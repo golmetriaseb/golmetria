@@ -35,12 +35,20 @@ espn historial CHN eventos 275 con córners en historial 275
 espn historial solo ECU partidos 378 con córners 301 con 1T córners 0
 espn historial solo URU partidos 335 con córners 0 con 1T córners 0
 espn historial solo COL partidos 465 con córners 465 con 1T córners 423
-espn historial solo KSA partidos 370 con córners 359 con 1T córners 0
+espn historial solo KSA partidos 373 con córners 362 con 1T córners 0
 corners espn EL1 Leicester Sheffield Weds 3 3 1T None None
+corners espn GER Magdeburg Nurnberg 2 6 1T None None
+corners espn GER Bielefeld Kaiserslautern 3 5 1T None None
 corners espn LL Vallecano Ath Bilbao 3 7 1T 2 3
-resultados: 564
+corners espn L2 Nancy Clermont 8 4 1T None None
+corners espn L2 Boulogne Rodez 6 4 1T None None
+corners espn L2 Guingamp Dijon 5 0 1T None None
+corners espn L2 Nantes Annecy 1 4 1T None None
+corners espn L2 Laval Dunkerque 6 4 1T None None
+corners espn TUR Corum Amedspor 7 3 1T None None
+resultados: 577
 {
- "generated": "2026-12-11T03:28:09.790041+00:00",
+ "generated": "2026-12-11T20:53:29.979861+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -74,7 +82,7 @@ resultados: 564
     "Wolves"
    ],
    "fav": false,
-   "fixtures_fd": 0,
+   "fixtures_fd": 10,
    "name_map": {
     "Ipswich Town": "Ipswich",
     "Newcastle United": "Newcastle",
@@ -187,5 +195,5 @@ resultados: 564
     "Reading",
     "Rotherham",
     "Sheffield Weds",
-    "Stevena
-partidos: 233
+    "Steven
+partidos: 251
