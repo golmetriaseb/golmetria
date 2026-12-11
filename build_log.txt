@@ -35,11 +35,12 @@ espn historial CHN eventos 275 con córners en historial 275
 espn historial solo ECU partidos 378 con córners 301 con 1T córners 0
 espn historial solo URU partidos 335 con córners 0 con 1T córners 0
 espn historial solo COL partidos 465 con córners 465 con 1T córners 423
-espn historial solo KSA partidos 367 con córners 357 con 1T córners 0
+espn historial solo KSA partidos 370 con córners 359 con 1T córners 0
+corners espn EL1 Leicester Sheffield Weds 3 3 1T None None
 corners espn LL Vallecano Ath Bilbao 3 7 1T 2 3
-resultados: 570
+resultados: 564
 {
- "generated": "2026-12-10T09:38:05.114634+00:00",
+ "generated": "2026-12-11T03:28:09.790041+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -148,9 +149,9 @@ resultados: 570
     "Lincoln City": "Lincoln",
     "Norwich City": "Norwich"
    },
-   "fixtures_espn": 12,
+   "fixtures_espn": 13,
    "espn_unmatched": 0,
-   "matches": 12
+   "matches": 13
   },
   "EL1": {
    "name": "League One",
@@ -187,4 +188,4 @@ resultados: 570
     "Rotherham",
     "Sheffield Weds",
     "Stevena
-partidos: 220
+partidos: 233
