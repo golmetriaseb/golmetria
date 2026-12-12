@@ -1,11 +1,4 @@
-espn historial EPL eventos 460 con córners en historial 460
-espn historial ENG eventos 701 con córners en historial 701
-espn historial EL1 eventos 639 con córners en historial 639
-espn historial SCO eventos 292 con córners en historial 292
-espn historial SC1 eventos 224 con córners en historial 141
-espn historial GB1 eventos 369 con córners en historial 369
-espn historial GER eventos 369 con córners en historial 367
-espn historial SA eventos 470 con córners en historial 470
+torial SA eventos 470 con córners en historial 470
 espn historial SB eventos 484 con córners en historial 484
 espn historial LL eventos 461 con córners en historial 461
 espn historial LL2 eventos 572 con córners en historial 572
@@ -32,23 +25,34 @@ espn historial RUS eventos 176 con córners en historial 156
 espn historial SWE eventos 280 con córners en historial 280
 espn historial USA eventos 437 con córners en historial 436
 espn historial CHN eventos 275 con córners en historial 275
-espn historial solo ECU partidos 378 con córners 301 con 1T córners 0
+espn historial solo ECU partidos 379 con córners 302 con 1T córners 0
 espn historial solo URU partidos 335 con córners 0 con 1T córners 0
 espn historial solo COL partidos 465 con córners 465 con 1T córners 423
 espn historial solo KSA partidos 373 con córners 362 con 1T córners 0
+corners espn ENG Bolton Wrexham 2 5 1T 1 1
 corners espn EL1 Leicester Sheffield Weds 3 3 1T None None
+corners espn SC1 Arbroath Partick 2 7 1T None None
+corners espn GB1 Hamburg Schalke 04 7 1 1T 2 1
 corners espn GER Magdeburg Nurnberg 2 6 1T None None
 corners espn GER Bielefeld Kaiserslautern 3 5 1T None None
-corners espn LL Vallecano Ath Bilbao 3 7 1T 2 3
+corners espn SA Udinese Frosinone 6 6 1T 5 1
+corners espn LL Elche Sevilla 6 1 1T 2 1
+corners espn LL2 Almeria Albacete 3 8 1T None None
+corners espn L1 Auxerre Toulouse 4 8 1T 1 7
 corners espn L2 Nancy Clermont 8 4 1T None None
 corners espn L2 Boulogne Rodez 6 4 1T None None
 corners espn L2 Guingamp Dijon 5 0 1T None None
 corners espn L2 Nantes Annecy 1 4 1T None None
 corners espn L2 Laval Dunkerque 6 4 1T None None
+corners espn BEL Genk Oud-Heverlee Leuven 10 3 1T None None
+corners espn POR Academico Viseu Arouca 11 3 1T 5 2
 corners espn TUR Corum Amedspor 7 3 1T None None
-resultados: 577
+corners espn JPN Cerezo Osaka Machida 2 1 1T None None
+corners espn JPN Shimizu S-Pulse Vissel Kobe 3 4 1T None None
+corners espn JPN Gamba Osaka FC Tokyo 1 4 1T None None
+resultados: 559
 {
- "generated": "2026-12-11T20:53:29.979861+00:00",
+ "generated": "2026-12-12T11:06:17.237190+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -96,9 +100,9 @@ resultados: 577
     "Hull City": "Hull",
     "Tottenham Hotspur": "Tottenham"
    },
-   "fixtures_espn": 10,
+   "fixtures_espn": 15,
    "espn_unmatched": 0,
-   "matches": 10
+   "matches": 15
   },
   "ENG": {
    "name": "Championship",
@@ -141,7 +145,6 @@ resultados: 577
    "fav": true,
    "fixtures_fd": 12,
    "name_map": {
-    "Bolton Wanderers": "Bolton",
     "Preston North End": "Preston",
     "Queens Park Rangers": "QPR",
     "Stoke City": "Stoke",
@@ -155,11 +158,12 @@ resultados: 577
     "West Ham United": "West Ham",
     "Wolverhampton Wanderers": "Wolves",
     "Lincoln City": "Lincoln",
-    "Norwich City": "Norwich"
+    "Norwich City": "Norwich",
+    "Bolton Wanderers": "Bolton"
    },
-   "fixtures_espn": 13,
+   "fixtures_espn": 23,
    "espn_unmatched": 0,
-   "matches": 13
+   "matches": 23
   },
   "EL1": {
    "name": "League One",
@@ -196,4 +200,4 @@ resultados: 577
     "Rotherham",
     "Sheffield Weds",
     "Steven
-partidos: 251
+partidos: 315
