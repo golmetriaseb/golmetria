@@ -1,44 +1,33 @@
- 2 2
-corners espn L1 Brest Troyes 2 5 1T 1 4
-corners espn L1 Le Havre Le Mans 3 11 1T 1 8
-corners espn L1 Nice Lens 3 7 1T 1 4
-corners espn L1 Auxerre Toulouse 4 8 1T 1 7
-corners espn L2 Pau FC St Etienne 5 6 1T None None
-corners espn L2 Red Star Grenoble 8 2 1T None None
-corners espn L2 Metz Reims 7 4 1T None None
-corners espn L2 Nancy Clermont 8 4 1T None None
-corners espn L2 Boulogne Rodez 6 4 1T None None
-corners espn L2 Guingamp Dijon 5 0 1T None None
-corners espn L2 Nantes Annecy 1 4 1T None None
-corners espn L2 Laval Dunkerque 6 4 1T None None
-corners espn ERE PSV Eindhoven Telstar 7 2 1T 4 0
-corners espn ERE Groningen Feyenoord 2 8 1T 0 6
-corners espn ERE Willem II Den Haag 0 5 1T 0 3
-corners espn ERE AZ Alkmaar Nijmegen 4 9 1T 1 5
+ ERE AZ Alkmaar Nijmegen 4 9 1T 1 5
+corners espn ERE Ajax Cambuur 3 4 1T 2 1
 corners espn ERE Utrecht For Sittard 8 0 1T 5 0
 corners espn ERE Heerenveen Go Ahead Eagles 4 4 1T 3 1
 corners espn ERE Zwolle Excelsior 2 7 1T 0 5
 corners espn BEL Anderlecht Charleroi 6 3 1T None None
 corners espn BEL Club Brugge Westerlo 9 4 1T None None
+corners espn BEL Mechelen St. Gilloise 3 4 1T None None
+corners espn BEL Gent St Truiden 4 6 1T None None
 corners espn BEL Kortrijk Lommel SK 7 2 1T None None
 corners espn BEL RAAL La Louviere Antwerp 4 6 1T None None
 corners espn BEL Beveren Cercle Brugge 15 4 1T None None
 corners espn BEL Waregem Standard 2 7 1T None None
-corners espn BEL Genk Oud-Heverlee Leuven 10 3 1T None None
 corners espn POR Casa Pia Nacional 6 5 1T None None
 corners espn POR Moreirense Famalicao 5 6 1T 4 3
+corners espn POR Guimaraes Alverca 5 3 1T 4 1
+corners espn POR Porto Estrela 7 2 1T 2 0
 corners espn POR Estoril Santa Clara 7 10 1T 5 1
 corners espn POR Maritimo Rio Ave 10 2 1T 4 0
 corners espn POR Gil Vicente Sp Lisbon 1 6 1T None None
-corners espn POR Academico Viseu Arouca 11 3 1T 5 2
 corners espn TUR Kocaelispor Genclerbirligi 5 3 1T None None
 corners espn TUR Rizespor Buyuksehyr 7 7 1T None None
 corners espn TUR Goztep Konyaspor 3 1 1T None None
+corners espn TUR Fenerbahce Trabzonspor 3 5 1T None None
 corners espn TUR Erzurumspor Kasimpasa 5 1 1T None None
 corners espn TUR Alanyaspor Samsunspor 7 2 1T None None
 corners espn TUR Eyupspor Galatasaray 1 2 1T None None
-corners espn TUR Corum Amedspor 7 3 1T None None
 corners espn GRE Atromitos Olympiakos 5 11 1T None None
+corners espn GRE AEK Volos NFC 8 3 1T None None
+corners espn GRE PAOK Panathinaikos 4 9 1T None None
 corners espn GRE Kalamata Panetolikos 5 2 1T None None
 corners espn GRE Iraklis Aris 3 8 1T None None
 corners espn GRE Levadeiakos Asteras Tripolis 11 4 1T None None
@@ -53,11 +42,20 @@ corners espn JPN Cerezo Osaka Machida 2 1 1T None None
 corners espn JPN Shimizu S-Pulse Vissel Kobe 3 4 1T None None
 corners espn JPN Gamba Osaka FC Tokyo 1 4 1T None None
 corners espn JPN Yokohama F. Marinos V-Varen Nagasaki 10 3 1T None None
+corners espn MEX Guadalajara Chivas Cruz Azul 11 4 1T 4 2
+corners espn NOR Bodo/Glimt Sarpsborg 08 3 6 1T None None
+corners espn NOR Fredrikstad Molde 4 6 1T None None
+corners espn NOR Start Kristiansund 1 5 1T None None
+corners espn NOR Lillestrom Tromso 1 3 1T None None
+corners espn NOR Rosenborg KFUM Oslo 13 3 1T None None
+corners espn NOR Sandefjord Valerenga 3 4 1T None None
+corners espn NOR Brann Aalesund 12 3 1T None None
+corners espn NOR Viking HamKam 11 4 1T None None
 corners espn USA New England Revolution Charlotte 2 6 1T 1 2
 corners espn USA Vancouver Whitecaps St. Louis City 6 6 1T 0 2
-resultados: 581
+resultados: 500
 {
- "generated": "2026-12-13T17:42:49.006510+00:00",
+ "generated": "2026-12-14T07:54:15.270045+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -93,21 +91,21 @@ resultados: 581
    "fav": false,
    "fixtures_fd": 10,
    "name_map": {
-    "Coventry City": "Coventry",
-    "Manchester United": "Man United",
     "Hull City": "Hull",
     "Tottenham Hotspur": "Tottenham",
     "Newcastle United": "Newcastle",
     "AFC Bournemouth": "Bournemouth",
+    "Coventry City": "Coventry",
     "Leeds United": "Leeds",
     "Manchester City": "Man City",
     "Brighton & Hove Albion": "Brighton",
     "Ipswich Town": "Ipswich",
-    "Nottingham Forest": "Nott'm Forest"
+    "Nottingham Forest": "Nott'm Forest",
+    "Manchester United": "Man United"
    },
-   "fixtures_espn": 12,
+   "fixtures_espn": 11,
    "espn_unmatched": 0,
-   "matches": 12
+   "matches": 11
   },
   "ENG": {
    "name": "Championship",
@@ -205,4 +203,4 @@ resultados: 581
     "Rotherham",
     "Sheffield Weds",
     "Steven
-partidos: 228
+partidos: 186
