@@ -40,9 +40,11 @@ corners espn EL1 Barnsley Milton Keynes Dons 7 6 1T None None
 corners espn EL1 Doncaster Oxford 5 6 1T None None
 corners espn EL1 Peterboro Notts County 3 6 1T None None
 corners espn SC1 Dunfermline Morton 9 3 1T None None
-resultados: 525
+corners espn JPN Gamba Osaka Kashiwa Reysol 9 4 1T None None
+corners espn JPN Kashima Antlers Machida 2 7 1T None None
+resultados: 527
 {
- "generated": "2026-12-16T01:11:35.470827+00:00",
+ "generated": "2026-12-16T12:24:36.605594+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
