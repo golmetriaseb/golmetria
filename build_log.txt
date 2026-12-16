@@ -1,4 +1,7 @@
-O eventos 296 con córners en historial 296
+espn historial EPL eventos 470 con córners en historial 470
+espn historial ENG eventos 713 con córners en historial 713
+espn historial EL1 eventos 651 con córners en historial 651
+espn historial SCO eventos 296 con córners en historial 296
 espn historial SC1 eventos 229 con córners en historial 146
 espn historial GB1 eventos 378 con córners en historial 378
 espn historial GER eventos 378 con córners en historial 376
@@ -15,42 +18,31 @@ espn historial TUR eventos 380 con córners en historial 380
 espn historial GRE eventos 298 con córners en historial 128
 espn historial SUI eventos 0 con córners en historial 0
 espn historial BRA eventos 496 con córners en historial 466
-espn historial ARG eventos 602 con córners en historial 561
-espn historial AUT eventos 235 con córners en historial 151
+espn historial ARG eventos 603 con córners en historial 562
+espn historial AUT eventos 241 con córners en historial 151
 espn historial DNK eventos 234 con córners en historial 234
 espn historial FIN eventos 0 con córners en historial 0
 espn historial IRL eventos 20 con córners en historial 0
-espn historial JPN eventos 236 con córners en historial 213
+espn historial JPN eventos 246 con córners en historial 222
 espn historial MEX eventos 271 con córners en historial 271
-espn historial NOR eventos 291 con córners en historial 291
+espn historial NOR eventos 299 con córners en historial 299
 espn historial POL eventos 0 con córners en historial 0
 espn historial ROU eventos 0 con córners en historial 0
 espn historial RUS eventos 176 con córners en historial 156
 espn historial SWE eventos 280 con córners en historial 280
-espn historial USA eventos 437 con córners en historial 436
+espn historial USA eventos 439 con córners en historial 438
 espn historial CHN eventos 275 con córners en historial 275
 espn historial solo ECU partidos 384 con córners 307 con 1T córners 0
 espn historial solo URU partidos 335 con córners 0 con 1T córners 0
 espn historial solo COL partidos 466 con córners 466 con 1T córners 424
-espn historial solo KSA partidos 376 con córners 365 con 1T córners 0
-corners espn JPN Okayama Kashiwa Reysol 4 7 1T None None
-corners espn JPN Kyoto Chiba 7 5 1T None None
-corners espn JPN Sanfrecce Hiroshima Kashima Antlers 3 4 1T None None
-corners espn JPN Avispa Fukuoka FC Tokyo 1 6 1T None None
-corners espn JPN Nagoya Grampus Mito 12 5 1T None None
-corners espn JPN Urawa Reds Kawasaki Frontale 9 5 1T None None
-corners espn MEX Guadalajara Chivas Cruz Azul 11 4 1T 4 2
-corners espn NOR Bodo/Glimt Sarpsborg 08 3 6 1T None None
-corners espn NOR Fredrikstad Molde 4 6 1T None None
-corners espn NOR Start Kristiansund 1 5 1T None None
-corners espn NOR Lillestrom Tromso 1 3 1T None None
-corners espn NOR Rosenborg KFUM Oslo 13 3 1T None None
-corners espn NOR Sandefjord Valerenga 3 4 1T None None
-corners espn NOR Brann Aalesund 12 3 1T None None
-corners espn NOR Viking HamKam 11 4 1T None None
-resultados: 502
+espn historial solo KSA partidos 378 con córners 367 con 1T córners 0
+corners espn EL1 Barnsley Milton Keynes Dons 7 6 1T None None
+corners espn EL1 Doncaster Oxford 5 6 1T None None
+corners espn EL1 Peterboro Notts County 3 6 1T None None
+corners espn SC1 Dunfermline Morton 9 3 1T None None
+resultados: 525
 {
- "generated": "2026-12-15T05:07:34.378561+00:00",
+ "generated": "2026-12-16T01:11:35.470827+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -84,7 +76,7 @@ resultados: 502
     "Wolves"
    ],
    "fav": false,
-   "fixtures_fd": 10,
+   "fixtures_fd": 0,
    "name_map": {
     "Newcastle United": "Newcastle",
     "AFC Bournemouth": "Bournemouth",
@@ -141,7 +133,7 @@ resultados: 502
     "Wrexham"
    ],
    "fav": true,
-   "fixtures_fd": 12,
+   "fixtures_fd": 0,
    "name_map": {
     "West Bromwich Albion": "West Brom",
     "Birmingham City": "Birmingham",
@@ -197,5 +189,5 @@ resultados: 502
     "Reading",
     "Rotherham",
     "Sheffield Weds",
-    "Steven
-partidos: 178
+    "Stevenag
+partidos: 177
