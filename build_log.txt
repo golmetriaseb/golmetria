@@ -1,8 +1,8 @@
 espn historial EPL eventos 470 con córners en historial 470
 espn historial ENG eventos 713 con córners en historial 713
-espn historial EL1 eventos 651 con córners en historial 651
+espn historial EL1 eventos 654 con córners en historial 654
 espn historial SCO eventos 296 con córners en historial 296
-espn historial SC1 eventos 229 con córners en historial 146
+espn historial SC1 eventos 230 con córners en historial 147
 espn historial GB1 eventos 378 con córners en historial 378
 espn historial GER eventos 378 con córners en historial 376
 espn historial SA eventos 480 con córners en historial 480
@@ -35,16 +35,12 @@ espn historial CHN eventos 275 con córners en historial 275
 espn historial solo ECU partidos 384 con córners 307 con 1T córners 0
 espn historial solo URU partidos 335 con córners 0 con 1T córners 0
 espn historial solo COL partidos 466 con córners 466 con 1T córners 424
-espn historial solo KSA partidos 378 con córners 367 con 1T córners 0
-corners espn EL1 Barnsley Milton Keynes Dons 7 6 1T None None
-corners espn EL1 Doncaster Oxford 5 6 1T None None
-corners espn EL1 Peterboro Notts County 3 6 1T None None
-corners espn SC1 Dunfermline Morton 9 3 1T None None
+espn historial solo KSA partidos 381 con córners 370 con 1T córners 0
 corners espn JPN Gamba Osaka Kashiwa Reysol 9 4 1T None None
 corners espn JPN Kashima Antlers Machida 2 7 1T None None
-resultados: 527
+resultados: 531
 {
- "generated": "2026-12-16T12:24:36.605594+00:00",
+ "generated": "2026-12-16T21:44:19.294156+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -159,10 +155,10 @@ resultados: 527
   },
   "EL1": {
    "name": "League One",
-   "hist": 768,
-   "last_result": "2026-12-12",
-   "has_corners": 768,
-   "has_half": 768,
+   "hist": 771,
+   "last_result": "2026-12-15",
+   "has_corners": 771,
+   "has_half": 771,
    "teams": [
     "AFC Wimbledon",
     "Barnsley",
@@ -192,4 +188,4 @@ resultados: 527
     "Rotherham",
     "Sheffield Weds",
     "Stevenag
-partidos: 177
+partidos: 171
