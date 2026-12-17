@@ -34,13 +34,13 @@ espn historial USA eventos 439 con córners en historial 438
 espn historial CHN eventos 275 con córners en historial 275
 espn historial solo ECU partidos 384 con córners 307 con 1T córners 0
 espn historial solo URU partidos 335 con córners 0 con 1T córners 0
-espn historial solo COL partidos 466 con córners 466 con 1T córners 424
+espn historial solo COL partidos 467 con córners 467 con 1T córners 425
 espn historial solo KSA partidos 381 con córners 370 con 1T córners 0
 corners espn JPN Gamba Osaka Kashiwa Reysol 9 4 1T None None
 corners espn JPN Kashima Antlers Machida 2 7 1T None None
-resultados: 513
+resultados: 514
 {
- "generated": "2026-12-17T02:25:41.039042+00:00",
+ "generated": "2026-12-17T09:50:21.404039+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
