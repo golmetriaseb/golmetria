@@ -15,7 +15,7 @@ espn historial ERE eventos 384 con córners en historial 384
 espn historial BEL eventos 366 con córners en historial 365
 espn historial POR eventos 368 con córners en historial 368
 espn historial TUR eventos 380 con córners en historial 380
-espn historial GRE eventos 298 con córners en historial 128
+espn historial GRE eventos 299 con córners en historial 129
 espn historial SUI eventos 0 con córners en historial 0
 espn historial BRA eventos 496 con córners en historial 466
 espn historial ARG eventos 603 con córners en historial 562
@@ -38,9 +38,9 @@ espn historial solo COL partidos 466 con córners 466 con 1T córners 424
 espn historial solo KSA partidos 381 con córners 370 con 1T córners 0
 corners espn JPN Gamba Osaka Kashiwa Reysol 9 4 1T None None
 corners espn JPN Kashima Antlers Machida 2 7 1T None None
-resultados: 531
+resultados: 513
 {
- "generated": "2026-12-16T21:44:19.294156+00:00",
+ "generated": "2026-12-17T02:25:41.039042+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -188,4 +188,4 @@ resultados: 531
     "Rotherham",
     "Sheffield Weds",
     "Stevenag
-partidos: 171
+partidos: 169
