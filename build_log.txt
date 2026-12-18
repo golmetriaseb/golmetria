@@ -40,7 +40,7 @@ corners espn JPN Gamba Osaka Kashiwa Reysol 9 4 1T None None
 corners espn JPN Kashima Antlers Machida 2 7 1T None None
 resultados: 496
 {
- "generated": "2026-12-18T00:37:37.519064+00:00",
+ "generated": "2026-12-18T06:35:56.988165+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
