@@ -35,10 +35,12 @@ espn historial CHN eventos 275 con córners en historial 275
 espn historial solo ECU partidos 384 con córners 307 con 1T córners 0
 espn historial solo URU partidos 335 con córners 0 con 1T córners 0
 espn historial solo COL partidos 467 con córners 467 con 1T córners 425
-espn historial solo KSA partidos 383 con córners 372 con 1T córners 0
-resultados: 498
+espn historial solo KSA partidos 385 con córners 373 con 1T córners 0
+corners espn TUR Amedspor Goztep 5 4 1T None None
+corners espn TUR Kasimpasa Fenerbahce 5 12 1T None None
+resultados: 502
 {
- "generated": "2026-12-18T13:53:01.980458+00:00",
+ "generated": "2026-12-18T18:54:38.745231+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -72,7 +74,7 @@ resultados: 498
     "Wolves"
    ],
    "fav": false,
-   "fixtures_fd": 0,
+   "fixtures_fd": 10,
    "name_map": {
     "Newcastle United": "Newcastle",
     "AFC Bournemouth": "Bournemouth",
@@ -129,7 +131,7 @@ resultados: 498
     "Wrexham"
    ],
    "fav": true,
-   "fixtures_fd": 0,
+   "fixtures_fd": 12,
    "name_map": {
     "West Bromwich Albion": "West Brom",
     "Birmingham City": "Birmingham",
@@ -185,5 +187,5 @@ resultados: 498
     "Reading",
     "Rotherham",
     "Sheffield Weds",
-    "Stevenag
-partidos: 181
+    "Steven
+partidos: 178
