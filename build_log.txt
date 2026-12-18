@@ -38,9 +38,9 @@ espn historial solo COL partidos 467 con córners 467 con 1T córners 425
 espn historial solo KSA partidos 383 con córners 372 con 1T córners 0
 corners espn JPN Gamba Osaka Kashiwa Reysol 9 4 1T None None
 corners espn JPN Kashima Antlers Machida 2 7 1T None None
-resultados: 516
+resultados: 496
 {
- "generated": "2026-12-17T21:13:28.788139+00:00",
+ "generated": "2026-12-18T00:37:37.519064+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -188,4 +188,4 @@ resultados: 516
     "Rotherham",
     "Sheffield Weds",
     "Stevenag
-partidos: 167
+partidos: 166
