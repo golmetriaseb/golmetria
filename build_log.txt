@@ -1,4 +1,4 @@
-espn historial EPL eventos 470 con córners en historial 470
+orial 470
 espn historial ENG eventos 713 con córners en historial 713
 espn historial EL1 eventos 654 con córners en historial 654
 espn historial SCO eventos 296 con córners en historial 296
@@ -36,11 +36,22 @@ espn historial solo ECU partidos 384 con córners 307 con 1T córners 0
 espn historial solo URU partidos 335 con córners 0 con 1T córners 0
 espn historial solo COL partidos 467 con córners 467 con 1T córners 425
 espn historial solo KSA partidos 385 con córners 373 con 1T córners 0
+corners espn ENG West Brom Sheffield United 7 1 1T 3 0
+corners espn EL1 Cambridge Stevenage 3 5 1T None None
+corners espn SC1 Queens Park Raith Rvs 2 1 1T None None
+corners espn GB1 Bayern Munich Werder Bremen 8 1 1T 4 1
+corners espn GER Nurnberg Osnabruck 6 5 1T None None
+corners espn GER Cottbus Holstein Kiel 4 6 1T None None
+corners espn SA Frosinone Lazio 5 4 1T 4 2
+corners espn SA Lecce Inter 8 1 1T None None
+corners espn SB Verona Cremonese 7 4 1T None None
+corners espn ERE Telstar Willem II 1 2 1T 1 0
+corners espn BEL Antwerp Oud-Heverlee Leuven 3 8 1T None None
 corners espn TUR Amedspor Goztep 5 4 1T None None
 corners espn TUR Kasimpasa Fenerbahce 5 12 1T None None
-resultados: 502
+resultados: 513
 {
- "generated": "2026-12-18T18:54:38.745231+00:00",
+ "generated": "2026-12-18T22:48:05.242472+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -133,7 +144,6 @@ resultados: 502
    "fav": true,
    "fixtures_fd": 12,
    "name_map": {
-    "West Bromwich Albion": "West Brom",
     "Birmingham City": "Birmingham",
     "West Ham United": "West Ham",
     "Cardiff City": "Cardiff",
@@ -149,7 +159,7 @@ resultados: 502
     "Blackburn Rovers": "Blackburn",
     "Queens Park Rangers": "QPR"
    },
-   "fixtures_espn": 12,
+   "fixtures_espn": 11,
    "espn_unmatched": 0,
    "matches": 12
   },
@@ -187,5 +197,8 @@ resultados: 502
     "Reading",
     "Rotherham",
     "Sheffield Weds",
-    "Steven
-partidos: 178
+    "Stevenage",
+    "Stockport",
+    "Wigan",
+    "
+partidos: 165
