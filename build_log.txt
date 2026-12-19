@@ -1,10 +1,4 @@
-storial 471
-espn historial LL2 eventos 583 con córners en historial 583
-espn historial L1 eventos 377 con córners en historial 335
-espn historial L2 eventos 369 con córners en historial 368
-espn historial ERE eventos 384 con córners en historial 384
-espn historial BEL eventos 366 con córners en historial 365
-espn historial POR eventos 368 con córners en historial 368
+OR eventos 368 con córners en historial 368
 espn historial TUR eventos 380 con córners en historial 380
 espn historial GRE eventos 299 con córners en historial 129
 espn historial SUI eventos 0 con córners en historial 0
@@ -31,6 +25,9 @@ corners espn ENG West Brom Sheffield United 7 1 1T 3 0
 corners espn EL1 Cambridge Stevenage 3 5 1T None None
 corners espn SC1 Queens Park Raith Rvs 2 1 1T None None
 corners espn GB1 Bayern Munich Werder Bremen 8 1 1T 4 1
+corners espn GER Karlsruhe Dresden 5 2 1T None None
+corners espn GER St Pauli Hertha 11 8 1T None None
+corners espn GER Wolfsburg Bielefeld 7 1 1T None None
 corners espn GER Nurnberg Osnabruck 6 5 1T None None
 corners espn GER Cottbus Holstein Kiel 4 6 1T None None
 corners espn SA Frosinone Lazio 5 4 1T 4 2
@@ -38,6 +35,7 @@ corners espn SA Lecce Inter 8 1 1T None None
 corners espn SB Verona Cremonese 7 4 1T None None
 corners espn ERE Telstar Willem II 1 2 1T 1 0
 corners espn BEL Antwerp Oud-Heverlee Leuven 3 8 1T None None
+corners espn TUR Konyaspor Eyupspor 4 1 1T None None
 corners espn TUR Amedspor Goztep 5 4 1T None None
 corners espn TUR Kasimpasa Fenerbahce 5 12 1T None None
 corners espn JPN Mito FC Tokyo 4 16 1T None None
@@ -46,12 +44,14 @@ corners espn JPN Avispa Fukuoka Shimizu S-Pulse 7 5 1T None None
 corners espn JPN V-Varen Nagasaki Urawa Reds 8 5 1T None None
 corners espn JPN Kashima Antlers FC Tokyo 10 4 1T None None
 corners espn JPN Vissel Kobe Yokohama F. Marinos 3 2 1T None None
+corners espn JPN Gamba Osaka Machida 2 1 1T None None
+corners espn JPN Kawasaki Frontale Kashiwa Reysol 3 9 1T None None
 corners espn JPN Chiba Cerezo Osaka 4 5 1T None None
 corners espn JPN Kyoto Okayama 4 2 1T None None
 corners espn USA Vancouver Whitecaps New England Revolution 10 3 1T 8 2
-resultados: 493
+resultados: 499
 {
- "generated": "2026-12-19T07:54:57.992076+00:00",
+ "generated": "2026-12-19T14:10:44.972838+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -199,4 +199,4 @@ resultados: 493
     "Rotherham",
     "Sheffield Weds",
     "Steven
-partidos: 205
+partidos: 196
