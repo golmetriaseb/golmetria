@@ -1,5 +1,4 @@
-orial 470
-espn historial ENG eventos 713 con córners en historial 713
+historial ENG eventos 713 con córners en historial 713
 espn historial EL1 eventos 654 con córners en historial 654
 espn historial SCO eventos 296 con córners en historial 296
 espn historial SC1 eventos 230 con córners en historial 147
@@ -40,7 +39,7 @@ corners espn ENG West Brom Sheffield United 7 1 1T 3 0
 corners espn EL1 Cambridge Stevenage 3 5 1T None None
 corners espn SC1 Queens Park Raith Rvs 2 1 1T None None
 corners espn GB1 Bayern Munich Werder Bremen 8 1 1T 4 1
-corners espn GER Nurnberg Osnabruck 6 5 1T None None
+detalle espn sin dato GER Expecting value: line 1 column 1 (char 0)
 corners espn GER Cottbus Holstein Kiel 4 6 1T None None
 corners espn SA Frosinone Lazio 5 4 1T 4 2
 corners espn SA Lecce Inter 8 1 1T None None
@@ -49,9 +48,9 @@ corners espn ERE Telstar Willem II 1 2 1T 1 0
 corners espn BEL Antwerp Oud-Heverlee Leuven 3 8 1T None None
 corners espn TUR Amedspor Goztep 5 4 1T None None
 corners espn TUR Kasimpasa Fenerbahce 5 12 1T None None
-resultados: 513
+resultados: 484
 {
- "generated": "2026-12-18T22:48:05.242472+00:00",
+ "generated": "2026-12-19T02:10:31.083866+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -99,9 +98,9 @@ resultados: 513
     "Nottingham Forest": "Nott'm Forest",
     "Manchester United": "Man United"
    },
-   "fixtures_espn": 10,
+   "fixtures_espn": 17,
    "espn_unmatched": 0,
-   "matches": 10
+   "matches": 17
   },
   "ENG": {
    "name": "Championship",
@@ -157,11 +156,12 @@ resultados: 513
     "Norwich City": "Norwich",
     "Wolverhampton Wanderers": "Wolves",
     "Blackburn Rovers": "Blackburn",
-    "Queens Park Rangers": "QPR"
+    "Queens Park Rangers": "QPR",
+    "West Bromwich Albion": "West Brom"
    },
-   "fixtures_espn": 11,
+   "fixtures_espn": 23,
    "espn_unmatched": 0,
-   "matches": 12
+   "matches": 23
   },
   "EL1": {
    "name": "League One",
@@ -197,8 +197,5 @@ resultados: 513
     "Reading",
     "Rotherham",
     "Sheffield Weds",
-    "Stevenage",
-    "Stockport",
-    "Wigan",
-    "
-partidos: 165
+    "Steven
+partidos: 209
