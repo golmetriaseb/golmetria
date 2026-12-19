@@ -1,12 +1,4 @@
-historial ENG eventos 713 con córners en historial 713
-espn historial EL1 eventos 654 con córners en historial 654
-espn historial SCO eventos 296 con córners en historial 296
-espn historial SC1 eventos 230 con córners en historial 147
-espn historial GB1 eventos 378 con córners en historial 378
-espn historial GER eventos 378 con córners en historial 376
-espn historial SA eventos 480 con córners en historial 480
-espn historial SB eventos 494 con córners en historial 494
-espn historial LL eventos 471 con córners en historial 471
+storial 471
 espn historial LL2 eventos 583 con córners en historial 583
 espn historial L1 eventos 377 con córners en historial 335
 espn historial L2 eventos 369 con córners en historial 368
@@ -39,7 +31,7 @@ corners espn ENG West Brom Sheffield United 7 1 1T 3 0
 corners espn EL1 Cambridge Stevenage 3 5 1T None None
 corners espn SC1 Queens Park Raith Rvs 2 1 1T None None
 corners espn GB1 Bayern Munich Werder Bremen 8 1 1T 4 1
-detalle espn sin dato GER Expecting value: line 1 column 1 (char 0)
+corners espn GER Nurnberg Osnabruck 6 5 1T None None
 corners espn GER Cottbus Holstein Kiel 4 6 1T None None
 corners espn SA Frosinone Lazio 5 4 1T 4 2
 corners espn SA Lecce Inter 8 1 1T None None
@@ -48,9 +40,18 @@ corners espn ERE Telstar Willem II 1 2 1T 1 0
 corners espn BEL Antwerp Oud-Heverlee Leuven 3 8 1T None None
 corners espn TUR Amedspor Goztep 5 4 1T None None
 corners espn TUR Kasimpasa Fenerbahce 5 12 1T None None
-resultados: 484
+corners espn JPN Mito FC Tokyo 4 16 1T None None
+corners espn JPN Nagoya Grampus Sanfrecce Hiroshima 2 6 1T None None
+corners espn JPN Avispa Fukuoka Shimizu S-Pulse 7 5 1T None None
+corners espn JPN V-Varen Nagasaki Urawa Reds 8 5 1T None None
+corners espn JPN Kashima Antlers FC Tokyo 10 4 1T None None
+corners espn JPN Vissel Kobe Yokohama F. Marinos 3 2 1T None None
+corners espn JPN Chiba Cerezo Osaka 4 5 1T None None
+corners espn JPN Kyoto Okayama 4 2 1T None None
+corners espn USA Vancouver Whitecaps New England Revolution 10 3 1T 8 2
+resultados: 493
 {
- "generated": "2026-12-19T02:10:31.083866+00:00",
+ "generated": "2026-12-19T07:54:57.992076+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -198,4 +199,4 @@ resultados: 484
     "Rotherham",
     "Sheffield Weds",
     "Steven
-partidos: 209
+partidos: 205
