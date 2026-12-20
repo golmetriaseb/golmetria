@@ -57,7 +57,7 @@ corners espn JPN Kyoto Okayama 4 2 1T None None
 corners espn USA Vancouver Whitecaps New England Revolution 10 3 1T 8 2
 resultados: 480
 {
- "generated": "2026-12-20T00:57:50.233082+00:00",
+ "generated": "2026-12-20T06:19:52.212663+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
