@@ -1,4 +1,12 @@
-T None None
+adrid 4 6 1T 1 4
+corners espn LL Sevilla Santander 6 2 1T 4 0
+corners espn LL Valencia Espanol 7 7 1T 0 4
+corners espn LL Osasuna Villarreal 3 5 1T 2 4
+corners espn LL Barcelona Sociedad 6 4 1T 5 2
+corners espn LL2 Albacete Mallorca 5 4 1T None None
+corners espn LL2 Tenerife Oviedo 9 1 1T None None
+corners espn LL2 Andorra Cadiz 7 3 1T None None
+corners espn LL2 Sp Gijon Leganes 1 4 1T None None
 corners espn LL2 Castellon Granada 10 1 1T None None
 corners espn LL2 Sabadell Las Palmas 5 3 1T None None
 corners espn LL2 Ceuta Eibar 7 7 1T None None
@@ -13,7 +21,6 @@ corners espn ERE PSV Eindhoven Zwolle 13 1 1T 9 1
 corners espn ERE Excelsior AZ Alkmaar 6 5 1T 2 2
 corners espn ERE For Sittard Sparta Rotterdam 12 4 1T 7 3
 corners espn ERE Utrecht Heerenveen 2 6 1T 0 4
-corners espn ERE Telstar Willem II 1 2 1T 1 0
 corners espn BEL Standard Anderlecht 4 3 1T None None
 corners espn BEL St Truiden Kortrijk 6 5 1T None None
 corners espn BEL St. Gilloise Club Brugge 7 2 1T None None
@@ -22,7 +29,6 @@ corners espn BEL Beveren Mechelen 3 1 1T None None
 corners espn BEL Cercle Brugge Waregem 6 2 1T None None
 corners espn BEL Lommel SK RAAL La Louviere 5 0 1T None None
 corners espn BEL Charleroi Genk 4 7 1T None None
-corners espn BEL Antwerp Oud-Heverlee Leuven 3 8 1T None None
 corners espn POR Nacional Moreirense 6 2 1T None None
 corners espn POR Estrela Maritimo 6 1 1T 2 1
 corners espn POR Santa Clara Guimaraes 10 7 1T 3 1
@@ -34,8 +40,6 @@ corners espn TUR Besiktas Rizespor 9 2 1T None None
 corners espn TUR Konyaspor Eyupspor 4 1 1T None None
 corners espn TUR Buyuksehyr Erzurumspor 5 3 1T None None
 corners espn TUR Galatasaray Alanyaspor 8 6 1T None None
-corners espn TUR Amedspor Goztep 5 4 1T None None
-corners espn TUR Kasimpasa Fenerbahce 5 12 1T None None
 corners espn GRE Olympiakos Panetolikos 16 3 1T None None
 corners espn GRE Panathinaikos Iraklis 8 2 1T None None
 corners espn GRE OFI Crete Kalamata 2 6 1T None None
@@ -51,12 +55,9 @@ corners espn JPN Kashima Antlers FC Tokyo 10 4 1T None None
 corners espn JPN Vissel Kobe Yokohama F. Marinos 3 2 1T None None
 corners espn JPN Gamba Osaka Machida 2 1 1T None None
 corners espn JPN Kawasaki Frontale Kashiwa Reysol 3 9 1T None None
-corners espn JPN Chiba Cerezo Osaka 4 5 1T None None
-corners espn JPN Kyoto Okayama 4 2 1T None None
-corners espn USA Vancouver Whitecaps New England Revolution 10 3 1T 8 2
-resultados: 528
+resultados: 429
 {
- "generated": "2026-12-20T22:24:02.752583+00:00",
+ "generated": "2026-12-21T02:04:56.571484+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -204,4 +205,4 @@ resultados: 528
     "Rotherham",
     "Sheffield Weds",
     "Steven
-partidos: 82
+partidos: 81
