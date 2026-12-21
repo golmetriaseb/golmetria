@@ -1,5 +1,4 @@
-adrid 4 6 1T 1 4
-corners espn LL Sevilla Santander 6 2 1T 4 0
+4 0
 corners espn LL Valencia Espanol 7 7 1T 0 4
 corners espn LL Osasuna Villarreal 3 5 1T 2 4
 corners espn LL Barcelona Sociedad 6 4 1T 5 2
@@ -34,6 +33,7 @@ corners espn POR Estrela Maritimo 6 1 1T 2 1
 corners espn POR Santa Clara Guimaraes 10 7 1T 3 1
 corners espn POR Alverca Gil Vicente 5 6 1T 0 1
 corners espn POR Arouca Casa Pia 9 3 1T 6 0
+corners espn TUR Trabzonspor Kocaelispor 9 4 1T None None
 corners espn TUR Genclerbirligi Corum 5 5 1T None None
 corners espn TUR Samsunspor Gaziantep 6 3 1T None None
 corners espn TUR Besiktas Rizespor 9 2 1T None None
@@ -55,9 +55,9 @@ corners espn JPN Kashima Antlers FC Tokyo 10 4 1T None None
 corners espn JPN Vissel Kobe Yokohama F. Marinos 3 2 1T None None
 corners espn JPN Gamba Osaka Machida 2 1 1T None None
 corners espn JPN Kawasaki Frontale Kashiwa Reysol 3 9 1T None None
-resultados: 429
+resultados: 432
 {
- "generated": "2026-12-21T08:54:17.822684+00:00",
+ "generated": "2026-12-21T18:57:30.591807+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -205,4 +205,4 @@ resultados: 429
     "Rotherham",
     "Sheffield Weds",
     "Steven
-partidos: 81
+partidos: 79
