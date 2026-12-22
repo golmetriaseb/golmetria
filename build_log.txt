@@ -38,7 +38,7 @@ espn historial solo COL partidos 467 con córners 467 con 1T córners 425
 espn historial solo KSA partidos 387 con córners 375 con 1T córners 0
 resultados: 448
 {
- "generated": "2026-12-22T08:53:55.564462+00:00",
+ "generated": "2026-12-22T16:46:18.366501+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -72,7 +72,7 @@ resultados: 448
     "Wolves"
    ],
    "fav": false,
-   "fixtures_fd": 10,
+   "fixtures_fd": 0,
    "name_map": {
     "Leeds United": "Leeds",
     "Brighton & Hove Albion": "Brighton",
@@ -129,7 +129,7 @@ resultados: 448
     "Wrexham"
    ],
    "fav": true,
-   "fixtures_fd": 12,
+   "fixtures_fd": 0,
    "name_map": {
     "Bolton Wanderers": "Bolton",
     "Blackburn Rovers": "Blackburn",
@@ -185,5 +185,5 @@ resultados: 448
     "Reading",
     "Rotherham",
     "Sheffield Weds",
-    "Steven
+    "Stevenag
 partidos: 101
