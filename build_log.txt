@@ -1,70 +1,51 @@
-4 0
-corners espn LL Valencia Espanol 7 7 1T 0 4
-corners espn LL Osasuna Villarreal 3 5 1T 2 4
-corners espn LL Barcelona Sociedad 6 4 1T 5 2
-corners espn LL2 Albacete Mallorca 5 4 1T None None
-corners espn LL2 Tenerife Oviedo 9 1 1T None None
-corners espn LL2 Andorra Cadiz 7 3 1T None None
-corners espn LL2 Sp Gijon Leganes 1 4 1T None None
-corners espn LL2 Castellon Granada 10 1 1T None None
-corners espn LL2 Sabadell Las Palmas 5 3 1T None None
-corners espn LL2 Ceuta Eibar 7 7 1T None None
-corners espn LL2 Burgos Girona 1 3 1T None None
-corners espn LL2 Sociedad B Cordoba 1 7 1T None None
-corners espn LL2 Almeria Valladolid 10 1 1T None None
-corners espn ERE Nijmegen Den Haag 11 1 1T 5 1
-corners espn ERE Feyenoord Twente 4 1 1T 3 0
-corners espn ERE Cambuur Groningen 6 7 1T 2 3
-corners espn ERE Go Ahead Eagles Ajax 11 7 1T 6 4
-corners espn ERE PSV Eindhoven Zwolle 13 1 1T 9 1
-corners espn ERE Excelsior AZ Alkmaar 6 5 1T 2 2
-corners espn ERE For Sittard Sparta Rotterdam 12 4 1T 7 3
-corners espn ERE Utrecht Heerenveen 2 6 1T 0 4
-corners espn BEL Standard Anderlecht 4 3 1T None None
-corners espn BEL St Truiden Kortrijk 6 5 1T None None
-corners espn BEL St. Gilloise Club Brugge 7 2 1T None None
-corners espn BEL Westerlo Gent 4 10 1T None None
-corners espn BEL Beveren Mechelen 3 1 1T None None
-corners espn BEL Cercle Brugge Waregem 6 2 1T None None
-corners espn BEL Lommel SK RAAL La Louviere 5 0 1T None None
-corners espn BEL Charleroi Genk 4 7 1T None None
-corners espn POR Nacional Moreirense 6 2 1T None None
-corners espn POR Estrela Maritimo 6 1 1T 2 1
-corners espn POR Santa Clara Guimaraes 10 7 1T 3 1
-corners espn POR Alverca Gil Vicente 5 6 1T 0 1
-corners espn POR Arouca Casa Pia 9 3 1T 6 0
-corners espn TUR Trabzonspor Kocaelispor 9 4 1T None None
-corners espn TUR Genclerbirligi Corum 5 5 1T None None
-corners espn TUR Samsunspor Gaziantep 6 3 1T None None
-corners espn TUR Besiktas Rizespor 9 2 1T None None
-corners espn TUR Konyaspor Eyupspor 4 1 1T None None
-corners espn TUR Buyuksehyr Erzurumspor 5 3 1T None None
-corners espn TUR Galatasaray Alanyaspor 8 6 1T None None
-corners espn GRE Olympiakos Panetolikos 16 3 1T None None
-corners espn GRE Panathinaikos Iraklis 8 2 1T None None
-corners espn GRE OFI Crete Kalamata 2 6 1T None None
-corners espn GRE Aris AEK 5 8 1T None None
-corners espn GRE Volos NFC Levadeiakos 10 0 1T None None
-corners espn GRE Asteras Tripolis PAOK 7 4 1T None None
-corners espn GRE Kifisia Atromitos 3 7 1T None None
-corners espn JPN Mito FC Tokyo 4 16 1T None None
-corners espn JPN Nagoya Grampus Sanfrecce Hiroshima 2 6 1T None None
-corners espn JPN Avispa Fukuoka Shimizu S-Pulse 7 5 1T None None
-corners espn JPN V-Varen Nagasaki Urawa Reds 8 5 1T None None
-corners espn JPN Kashima Antlers FC Tokyo 10 4 1T None None
-corners espn JPN Vissel Kobe Yokohama F. Marinos 3 2 1T None None
-corners espn JPN Gamba Osaka Machida 2 1 1T None None
-corners espn JPN Kawasaki Frontale Kashiwa Reysol 3 9 1T None None
-resultados: 432
+espn historial EPL eventos 480 con córners en historial 480
+espn historial ENG eventos 725 con córners en historial 725
+espn historial EL1 eventos 666 con córners en historial 666
+espn historial SCO eventos 302 con córners en historial 302
+espn historial SC1 eventos 235 con córners en historial 152
+espn historial GB1 eventos 387 con córners en historial 387
+espn historial GER eventos 387 con córners en historial 385
+espn historial SA eventos 490 con córners en historial 490
+espn historial SB eventos 504 con córners en historial 504
+espn historial LL eventos 481 con córners en historial 481
+espn historial LL2 eventos 594 con córners en historial 594
+espn historial L1 eventos 377 con córners en historial 335
+espn historial L2 eventos 369 con córners en historial 368
+espn historial ERE eventos 393 con córners en historial 393
+espn historial BEL eventos 375 con córners en historial 374
+espn historial POR eventos 375 con córners en historial 375
+espn historial TUR eventos 389 con córners en historial 389
+espn historial GRE eventos 306 con córners en historial 136
+espn historial SUI eventos 0 con córners en historial 0
+espn historial BRA eventos 496 con córners en historial 466
+espn historial ARG eventos 603 con córners en historial 562
+espn historial AUT eventos 241 con córners en historial 151
+espn historial DNK eventos 234 con córners en historial 234
+espn historial FIN eventos 0 con córners en historial 0
+espn historial IRL eventos 20 con córners en historial 0
+espn historial JPN eventos 256 con córners en historial 231
+espn historial MEX eventos 271 con córners en historial 271
+espn historial NOR eventos 299 con córners en historial 299
+espn historial POL eventos 0 con córners en historial 0
+espn historial ROU eventos 0 con córners en historial 0
+espn historial RUS eventos 176 con córners en historial 156
+espn historial SWE eventos 280 con córners en historial 280
+espn historial USA eventos 439 con córners en historial 438
+espn historial CHN eventos 275 con córners en historial 275
+espn historial solo ECU partidos 384 con córners 307 con 1T córners 0
+espn historial solo URU partidos 335 con córners 0 con 1T córners 0
+espn historial solo COL partidos 467 con córners 467 con 1T córners 425
+espn historial solo KSA partidos 387 con córners 375 con 1T córners 0
+resultados: 448
 {
- "generated": "2026-12-21T18:57:30.591807+00:00",
+ "generated": "2026-12-22T01:25:30.452602+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
-   "hist": 530,
-   "last_result": "2026-12-14",
-   "has_corners": 530,
-   "has_half": 530,
+   "hist": 540,
+   "last_result": "2026-12-21",
+   "has_corners": 540,
+   "has_half": 540,
    "teams": [
     "Arsenal",
     "Aston Villa",
@@ -105,16 +86,16 @@ resultados: 432
     "Manchester United": "Man United",
     "Nottingham Forest": "Nott'm Forest"
    },
-   "fixtures_espn": 11,
+   "fixtures_espn": 13,
    "espn_unmatched": 0,
-   "matches": 11
+   "matches": 13
   },
   "ENG": {
    "name": "Championship",
-   "hist": 804,
-   "last_result": "2026-12-13",
-   "has_corners": 804,
-   "has_half": 804,
+   "hist": 816,
+   "last_result": "2026-12-19",
+   "has_corners": 816,
+   "has_half": 816,
    "teams": [
     "Birmingham",
     "Blackburn",
@@ -166,16 +147,16 @@ resultados: 432
     "Wolverhampton Wanderers": "Wolves",
     "Swansea City": "Swansea"
    },
-   "fixtures_espn": 12,
+   "fixtures_espn": 24,
    "espn_unmatched": 0,
-   "matches": 12
+   "matches": 24
   },
   "EL1": {
    "name": "League One",
-   "hist": 771,
-   "last_result": "2026-12-15",
-   "has_corners": 771,
-   "has_half": 771,
+   "hist": 783,
+   "last_result": "2026-12-19",
+   "has_corners": 783,
+   "has_half": 783,
    "teams": [
     "AFC Wimbledon",
     "Barnsley",
@@ -205,4 +186,4 @@ resultados: 432
     "Rotherham",
     "Sheffield Weds",
     "Steven
-partidos: 79
+partidos: 101
