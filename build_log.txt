@@ -37,11 +37,14 @@ espn historial solo URU partidos 335 con córners 0 con 1T córners 0
 espn historial solo COL partidos 467 con córners 467 con 1T córners 425
 espn historial solo KSA partidos 387 con córners 375 con 1T córners 0
 corners espn EL1 Mansfield Leyton Orient 7 8 1T None None
+corners espn SC1 Arbroath Inverness C 2 9 1T None None
+corners espn SC1 Ayr Morton 12 0 1T None None
 corners espn POR Sp Braga Academico Viseu 10 5 1T 7 0
 corners espn POR Sp Lisbon Estoril 6 5 1T None None
-resultados: 438
+corners espn GRE Olympiakos AEK 4 5 1T None None
+resultados: 441
 {
- "generated": "2026-12-23T17:17:11.245062+00:00",
+ "generated": "2026-12-23T21:58:55.078635+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -189,4 +192,4 @@ resultados: 438
     "Rotherham",
     "Sheffield Weds",
     "Stevenag
-partidos: 112
+partidos: 111
