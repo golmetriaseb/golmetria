@@ -41,7 +41,7 @@ corners espn POR Sp Braga Academico Viseu 10 5 1T 7 0
 corners espn POR Sp Lisbon Estoril 6 5 1T None None
 resultados: 438
 {
- "generated": "2026-12-23T09:59:22.305330+00:00",
+ "generated": "2026-12-23T17:17:11.245062+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
