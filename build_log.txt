@@ -42,9 +42,9 @@ corners espn SC1 Ayr Morton 12 0 1T None None
 corners espn POR Sp Braga Academico Viseu 10 5 1T 7 0
 corners espn POR Sp Lisbon Estoril 6 5 1T None None
 corners espn GRE Olympiakos AEK 4 5 1T None None
-resultados: 441
+resultados: 427
 {
- "generated": "2026-12-23T21:58:55.078635+00:00",
+ "generated": "2026-12-24T02:38:41.413939+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -192,4 +192,4 @@ resultados: 441
     "Rotherham",
     "Sheffield Weds",
     "Stevenag
-partidos: 111
+partidos: 112
