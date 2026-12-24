@@ -1,8 +1,8 @@
 espn historial EPL eventos 480 con córners en historial 480
 espn historial ENG eventos 725 con córners en historial 725
-espn historial EL1 eventos 666 con córners en historial 666
+espn historial EL1 eventos 667 con córners en historial 667
 espn historial SCO eventos 302 con córners en historial 302
-espn historial SC1 eventos 235 con córners en historial 152
+espn historial SC1 eventos 237 con córners en historial 154
 espn historial GB1 eventos 387 con córners en historial 387
 espn historial GER eventos 387 con córners en historial 385
 espn historial SA eventos 490 con córners en historial 490
@@ -13,9 +13,9 @@ espn historial L1 eventos 377 con córners en historial 335
 espn historial L2 eventos 369 con córners en historial 368
 espn historial ERE eventos 393 con córners en historial 393
 espn historial BEL eventos 375 con córners en historial 374
-espn historial POR eventos 375 con córners en historial 375
+espn historial POR eventos 377 con córners en historial 377
 espn historial TUR eventos 389 con córners en historial 389
-espn historial GRE eventos 306 con córners en historial 136
+espn historial GRE eventos 307 con córners en historial 137
 espn historial SUI eventos 0 con córners en historial 0
 espn historial BRA eventos 496 con córners en historial 466
 espn historial ARG eventos 603 con córners en historial 562
@@ -36,15 +36,9 @@ espn historial solo ECU partidos 384 con córners 307 con 1T córners 0
 espn historial solo URU partidos 335 con córners 0 con 1T córners 0
 espn historial solo COL partidos 467 con córners 467 con 1T córners 425
 espn historial solo KSA partidos 387 con córners 375 con 1T córners 0
-corners espn EL1 Mansfield Leyton Orient 7 8 1T None None
-corners espn SC1 Arbroath Inverness C 2 9 1T None None
-corners espn SC1 Ayr Morton 12 0 1T None None
-corners espn POR Sp Braga Academico Viseu 10 5 1T 7 0
-corners espn POR Sp Lisbon Estoril 6 5 1T None None
-corners espn GRE Olympiakos AEK 4 5 1T None None
 resultados: 427
 {
- "generated": "2026-12-24T10:23:33.453946+00:00",
+ "generated": "2026-12-24T17:44:30.384151+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -78,7 +72,7 @@ resultados: 427
     "Wolves"
    ],
    "fav": false,
-   "fixtures_fd": 0,
+   "fixtures_fd": 10,
    "name_map": {
     "Leeds United": "Leeds",
     "Brighton & Hove Albion": "Brighton",
@@ -135,7 +129,7 @@ resultados: 427
     "Wrexham"
    ],
    "fav": true,
-   "fixtures_fd": 0,
+   "fixtures_fd": 12,
    "name_map": {
     "Bolton Wanderers": "Bolton",
     "Blackburn Rovers": "Blackburn",
@@ -159,10 +153,10 @@ resultados: 427
   },
   "EL1": {
    "name": "League One",
-   "hist": 783,
-   "last_result": "2026-12-19",
-   "has_corners": 783,
-   "has_half": 783,
+   "hist": 784,
+   "last_result": "2026-12-22",
+   "has_corners": 784,
+   "has_half": 784,
    "teams": [
     "AFC Wimbledon",
     "Barnsley",
@@ -191,5 +185,5 @@ resultados: 427
     "Reading",
     "Rotherham",
     "Sheffield Weds",
-    "Stevenag
+    "Steven
 partidos: 112
