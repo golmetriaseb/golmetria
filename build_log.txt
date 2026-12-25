@@ -36,9 +36,9 @@ espn historial solo ECU partidos 384 con córners 307 con 1T córners 0
 espn historial solo URU partidos 335 con córners 0 con 1T córners 0
 espn historial solo COL partidos 467 con córners 467 con 1T córners 425
 espn historial solo KSA partidos 387 con córners 375 con 1T córners 0
-resultados: 427
+resultados: 421
 {
- "generated": "2026-12-24T22:54:53.013660+00:00",
+ "generated": "2026-12-25T03:06:47.608850+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -86,9 +86,9 @@ resultados: 427
     "Manchester United": "Man United",
     "Nottingham Forest": "Nott'm Forest"
    },
-   "fixtures_espn": 20,
+   "fixtures_espn": 21,
    "espn_unmatched": 0,
-   "matches": 20
+   "matches": 21
   },
   "ENG": {
    "name": "Championship",
@@ -147,9 +147,9 @@ resultados: 427
     "Wolverhampton Wanderers": "Wolves",
     "Swansea City": "Swansea"
    },
-   "fixtures_espn": 24,
+   "fixtures_espn": 36,
    "espn_unmatched": 0,
-   "matches": 24
+   "matches": 36
   },
   "EL1": {
    "name": "League One",
@@ -186,4 +186,4 @@ resultados: 427
     "Rotherham",
     "Sheffield Weds",
     "Steven
-partidos: 112
+partidos: 137
