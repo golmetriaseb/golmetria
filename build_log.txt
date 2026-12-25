@@ -38,7 +38,7 @@ espn historial solo COL partidos 467 con córners 467 con 1T córners 425
 espn historial solo KSA partidos 387 con córners 375 con 1T córners 0
 resultados: 421
 {
- "generated": "2026-12-25T03:06:47.608850+00:00",
+ "generated": "2026-12-25T10:32:41.898159+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
