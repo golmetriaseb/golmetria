@@ -36,9 +36,13 @@ espn historial solo ECU partidos 384 con córners 307 con 1T córners 0
 espn historial solo URU partidos 335 con córners 0 con 1T córners 0
 espn historial solo COL partidos 467 con córners 467 con 1T córners 425
 espn historial solo KSA partidos 387 con córners 375 con 1T córners 0
-resultados: 395
+corners espn EPL Aston Villa Leeds 5 5 1T 2 1
+corners espn ENG Bolton Burnley 6 3 1T 5 1
+corners espn ENG Sheffield United Middlesbrough 4 3 1T 1 1
+corners espn BEL Club Brugge Charleroi 6 0 1T None None
+resultados: 399
 {
- "generated": "2026-12-26T09:58:40.612156+00:00",
+ "generated": "2026-12-26T16:25:20.781404+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -74,7 +78,6 @@ resultados: 395
    "fav": false,
    "fixtures_fd": 10,
    "name_map": {
-    "Leeds United": "Leeds",
     "Brighton & Hove Albion": "Brighton",
     "Ipswich Town": "Ipswich",
     "Tottenham Hotspur": "Tottenham",
@@ -84,11 +87,12 @@ resultados: 395
     "Manchester City": "Man City",
     "Coventry City": "Coventry",
     "Manchester United": "Man United",
-    "Nottingham Forest": "Nott'm Forest"
+    "Nottingham Forest": "Nott'm Forest",
+    "Leeds United": "Leeds"
    },
-   "fixtures_espn": 28,
+   "fixtures_espn": 27,
    "espn_unmatched": 0,
-   "matches": 28
+   "matches": 27
   },
   "ENG": {
    "name": "Championship",
@@ -131,7 +135,6 @@ resultados: 395
    "fav": true,
    "fixtures_fd": 12,
    "name_map": {
-    "Bolton Wanderers": "Bolton",
     "Blackburn Rovers": "Blackburn",
     "Birmingham City": "Birmingham",
     "Cardiff City": "Cardiff",
@@ -145,11 +148,12 @@ resultados: 395
     "West Ham United": "West Ham",
     "Norwich City": "Norwich",
     "Wolverhampton Wanderers": "Wolves",
-    "Swansea City": "Swansea"
+    "Swansea City": "Swansea",
+    "Bolton Wanderers": "Bolton"
    },
-   "fixtures_espn": 36,
+   "fixtures_espn": 34,
    "espn_unmatched": 0,
-   "matches": 36
+   "matches": 34
   },
   "EL1": {
    "name": "League One",
@@ -186,4 +190,4 @@ resultados: 395
     "Rotherham",
     "Sheffield Weds",
     "Steven
-partidos: 184
+partidos: 180
