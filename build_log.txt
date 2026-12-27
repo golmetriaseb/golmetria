@@ -1,12 +1,4 @@
- historial 156
-espn historial SWE eventos 280 con córners en historial 280
-espn historial USA eventos 439 con córners en historial 438
-espn historial CHN eventos 275 con córners en historial 275
-espn historial solo ECU partidos 384 con córners 307 con 1T córners 0
-espn historial solo URU partidos 335 con córners 0 con 1T córners 0
-espn historial solo COL partidos 467 con córners 467 con 1T córners 425
-espn historial solo KSA partidos 387 con córners 375 con 1T córners 0
-corners espn EPL Aston Villa Leeds 5 5 1T 2 1
+n EPL Aston Villa Leeds 5 5 1T 2 1
 corners espn EPL Everton Sunderland 11 4 1T 4 1
 corners espn EPL Fulham Brighton 4 11 1T None None
 corners espn EPL Ipswich Brentford 2 3 1T 2 1
@@ -47,16 +39,26 @@ corners espn SC1 Dunfermline Raith Rvs 5 7 1T None None
 corners espn SC1 Livingston Stenhousemuir 5 6 1T None None
 corners espn SC1 Partick Queens Park 8 1 1T None None
 corners espn SB Modena Palermo 3 1 1T None None
+corners espn SB Arezzo Vicenza 5 5 1T None None
+corners espn SB Catanzaro Empoli 7 8 1T None None
+corners espn SB Cremonese Ascoli 10 5 1T None None
+corners espn SB Mantova Padova 7 4 1T None None
+corners espn SB Sudtirol Carrarese 1 4 1T None None
+corners espn SB Virtus Entella Benevento 4 5 1T None None
+corners espn SB Cesena Pisa 4 4 1T None None
 corners espn SB Avellino Juve Stabia 3 5 1T None None
 corners espn BEL Anderlecht St Truiden 5 4 1T None None
+corners espn BEL Genk Lommel SK 10 1 1T None None
+corners espn BEL Gent Antwerp 6 0 1T None None
 corners espn BEL Club Brugge Charleroi 6 0 1T None None
 corners espn BEL Kortrijk Cercle Brugge 2 4 1T None None
 corners espn BEL Oud-Heverlee Leuven Westerlo 6 4 1T None None
 corners espn BEL RAAL La Louviere Beveren 5 4 1T None None
 corners espn BEL Standard St. Gilloise 2 13 1T None None
-resultados: 341
+corners espn POR Santa Clara Estrela 6 2 1T 3 0
+resultados: 353
 {
- "generated": "2026-12-27T14:37:52.566230+00:00",
+ "generated": "2026-12-27T19:47:03.238459+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -92,21 +94,21 @@ resultados: 341
    "fav": false,
    "fixtures_fd": 10,
    "name_map": {
-    "Coventry City": "Coventry",
-    "Manchester United": "Man United",
-    "Nottingham Forest": "Nott'm Forest",
     "Hull City": "Hull",
     "Leeds United": "Leeds",
     "Tottenham Hotspur": "Tottenham",
     "Brighton & Hove Albion": "Brighton",
     "Manchester City": "Man City",
+    "Coventry City": "Coventry",
     "AFC Bournemouth": "Bournemouth",
+    "Manchester United": "Man United",
     "Newcastle United": "Newcastle",
+    "Nottingham Forest": "Nott'm Forest",
     "Ipswich Town": "Ipswich"
    },
-   "fixtures_espn": 23,
+   "fixtures_espn": 21,
    "espn_unmatched": 0,
-   "matches": 23
+   "matches": 21
   },
   "ENG": {
    "name": "Championship",
@@ -204,4 +206,4 @@ resultados: 341
     "Rotherham",
     "Sheffield Weds",
     "Steven
-partidos: 163
+partidos: 150
