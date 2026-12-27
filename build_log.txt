@@ -55,7 +55,7 @@ corners espn BEL RAAL La Louviere Beveren 5 4 1T None None
 corners espn BEL Standard St. Gilloise 2 13 1T None None
 resultados: 338
 {
- "generated": "2026-12-27T00:48:55.510855+00:00",
+ "generated": "2026-12-27T07:15:05.487516+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
