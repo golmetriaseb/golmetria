@@ -1,6 +1,4 @@
-historial POL eventos 0 con córners en historial 0
-espn historial ROU eventos 0 con córners en historial 0
-espn historial RUS eventos 176 con córners en historial 156
+ historial 156
 espn historial SWE eventos 280 con córners en historial 280
 espn historial USA eventos 439 con córners en historial 438
 espn historial CHN eventos 275 con córners en historial 275
@@ -39,6 +37,7 @@ corners espn EL1 Notts County Cambridge 3 8 1T None None
 corners espn EL1 Oxford Plymouth 13 3 1T None None
 corners espn EL1 Peterboro Wycombe 2 5 1T None None
 corners espn EL1 Stevenage Reading 4 3 1T None None
+corners espn SCO Hearts Hibernian 5 6 1T None None
 corners espn SCO Celtic Motherwell 7 4 1T None None
 corners espn SCO Dundee St Mirren 4 5 1T None None
 corners espn SCO Falkirk Dundee United 4 9 1T None None
@@ -47,15 +46,17 @@ corners espn SCO Kilmarnock Rangers 7 13 1T None None
 corners espn SC1 Dunfermline Raith Rvs 5 7 1T None None
 corners espn SC1 Livingston Stenhousemuir 5 6 1T None None
 corners espn SC1 Partick Queens Park 8 1 1T None None
+corners espn SB Modena Palermo 3 1 1T None None
 corners espn SB Avellino Juve Stabia 3 5 1T None None
+corners espn BEL Anderlecht St Truiden 5 4 1T None None
 corners espn BEL Club Brugge Charleroi 6 0 1T None None
 corners espn BEL Kortrijk Cercle Brugge 2 4 1T None None
 corners espn BEL Oud-Heverlee Leuven Westerlo 6 4 1T None None
 corners espn BEL RAAL La Louviere Beveren 5 4 1T None None
 corners espn BEL Standard St. Gilloise 2 13 1T None None
-resultados: 338
+resultados: 341
 {
- "generated": "2026-12-27T07:15:05.487516+00:00",
+ "generated": "2026-12-27T14:37:52.566230+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -203,4 +204,4 @@ resultados: 338
     "Rotherham",
     "Sheffield Weds",
     "Steven
-partidos: 164
+partidos: 163
