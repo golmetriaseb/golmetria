@@ -56,9 +56,9 @@ corners espn BEL Oud-Heverlee Leuven Westerlo 6 4 1T None None
 corners espn BEL RAAL La Louviere Beveren 5 4 1T None None
 corners espn BEL Standard St. Gilloise 2 13 1T None None
 corners espn POR Santa Clara Estrela 6 2 1T 3 0
-resultados: 356
+resultados: 271
 {
- "generated": "2026-12-27T23:54:22.979165+00:00",
+ "generated": "2026-12-28T06:33:05.483239+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -206,4 +206,4 @@ resultados: 356
     "Rotherham",
     "Sheffield Weds",
     "Steven
-partidos: 146
+partidos: 153
