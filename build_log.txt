@@ -58,7 +58,7 @@ corners espn BEL Standard St. Gilloise 2 13 1T None None
 corners espn POR Santa Clara Estrela 6 2 1T 3 0
 resultados: 271
 {
- "generated": "2026-12-28T06:33:05.483239+00:00",
+ "generated": "2026-12-28T17:48:58.159488+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
