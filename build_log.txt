@@ -1,6 +1,4 @@
-n EPL Aston Villa Leeds 5 5 1T 2 1
-corners espn EPL Everton Sunderland 11 4 1T 4 1
-corners espn EPL Fulham Brighton 4 11 1T None None
+ulham Brighton 4 11 1T None None
 corners espn EPL Ipswich Brentford 2 3 1T 2 1
 corners espn EPL Tottenham Bournemouth 5 4 1T 2 1
 corners espn EPL Hull Liverpool 2 8 1T 1 7
@@ -46,19 +44,21 @@ corners espn SB Mantova Padova 7 4 1T None None
 corners espn SB Sudtirol Carrarese 1 4 1T None None
 corners espn SB Virtus Entella Benevento 4 5 1T None None
 corners espn SB Cesena Pisa 4 4 1T None None
+corners espn SB Sampdoria Verona 6 8 1T None None
 corners espn SB Avellino Juve Stabia 3 5 1T None None
 corners espn BEL Anderlecht St Truiden 5 4 1T None None
 corners espn BEL Genk Lommel SK 10 1 1T None None
 corners espn BEL Gent Antwerp 6 0 1T None None
+corners espn BEL Mechelen Waregem 5 5 1T None None
 corners espn BEL Club Brugge Charleroi 6 0 1T None None
 corners espn BEL Kortrijk Cercle Brugge 2 4 1T None None
 corners espn BEL Oud-Heverlee Leuven Westerlo 6 4 1T None None
 corners espn BEL RAAL La Louviere Beveren 5 4 1T None None
 corners espn BEL Standard St. Gilloise 2 13 1T None None
 corners espn POR Santa Clara Estrela 6 2 1T 3 0
-resultados: 353
+resultados: 356
 {
- "generated": "2026-12-27T19:47:03.238459+00:00",
+ "generated": "2026-12-27T23:54:22.979165+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -106,9 +106,9 @@ resultados: 353
     "Nottingham Forest": "Nott'm Forest",
     "Ipswich Town": "Ipswich"
    },
-   "fixtures_espn": 21,
+   "fixtures_espn": 20,
    "espn_unmatched": 0,
-   "matches": 21
+   "matches": 20
   },
   "ENG": {
    "name": "Championship",
@@ -206,4 +206,4 @@ resultados: 353
     "Rotherham",
     "Sheffield Weds",
     "Steven
-partidos: 150
+partidos: 146
