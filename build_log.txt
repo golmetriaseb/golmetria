@@ -1,71 +1,51 @@
-ulham Brighton 4 11 1T None None
-corners espn EPL Ipswich Brentford 2 3 1T 2 1
-corners espn EPL Tottenham Bournemouth 5 4 1T 2 1
-corners espn EPL Hull Liverpool 2 8 1T 1 7
-corners espn EPL Newcastle Man City 6 4 1T 3 1
-corners espn ENG Bolton Burnley 6 3 1T 5 1
-corners espn ENG Sheffield United Middlesbrough 4 3 1T 1 1
-corners espn ENG Blackburn Birmingham 8 4 1T 5 1
-corners espn ENG Cardiff Millwall 12 4 1T 3 3
-corners espn ENG Charlton Southampton 3 7 1T 3 4
-corners espn ENG Lincoln West Brom 1 5 1T 1 4
-corners espn ENG Portsmouth Watford 4 4 1T 2 1
-corners espn ENG Preston Derby 6 2 1T 2 1
-corners espn ENG QPR Bristol City 11 10 1T 5 5
-corners espn ENG Stoke Wrexham 7 1 1T 1 1
-corners espn ENG West Ham Norwich 8 3 1T 3 1
-corners espn ENG Wolves Swansea 4 4 1T 3 2
-corners espn EL1 Bradford Stockport 4 4 1T None None
-corners espn EL1 Burton Sheffield Weds 8 4 1T None None
-corners espn EL1 Doncaster Wigan 1 8 1T None None
-corners espn EL1 Huddersfield Blackpool 15 3 1T None None
-corners espn EL1 Leicester AFC Wimbledon 8 3 1T None None
-corners espn EL1 Luton Bromley 5 5 1T None None
-corners espn EL1 Mansfield Barnsley 8 4 1T None None
-corners espn EL1 Milton Keynes Dons Leyton Orient 3 5 1T None None
-corners espn EL1 Notts County Cambridge 3 8 1T None None
-corners espn EL1 Oxford Plymouth 13 3 1T None None
-corners espn EL1 Peterboro Wycombe 2 5 1T None None
-corners espn EL1 Stevenage Reading 4 3 1T None None
-corners espn SCO Hearts Hibernian 5 6 1T None None
-corners espn SCO Celtic Motherwell 7 4 1T None None
-corners espn SCO Dundee St Mirren 4 5 1T None None
-corners espn SCO Falkirk Dundee United 4 9 1T None None
-corners espn SCO St Johnstone Aberdeen 6 5 1T None None
-corners espn SCO Kilmarnock Rangers 7 13 1T None None
-corners espn SC1 Dunfermline Raith Rvs 5 7 1T None None
-corners espn SC1 Livingston Stenhousemuir 5 6 1T None None
-corners espn SC1 Partick Queens Park 8 1 1T None None
-corners espn SB Modena Palermo 3 1 1T None None
-corners espn SB Arezzo Vicenza 5 5 1T None None
-corners espn SB Catanzaro Empoli 7 8 1T None None
-corners espn SB Cremonese Ascoli 10 5 1T None None
-corners espn SB Mantova Padova 7 4 1T None None
-corners espn SB Sudtirol Carrarese 1 4 1T None None
-corners espn SB Virtus Entella Benevento 4 5 1T None None
-corners espn SB Cesena Pisa 4 4 1T None None
-corners espn SB Sampdoria Verona 6 8 1T None None
-corners espn SB Avellino Juve Stabia 3 5 1T None None
-corners espn BEL Anderlecht St Truiden 5 4 1T None None
-corners espn BEL Genk Lommel SK 10 1 1T None None
-corners espn BEL Gent Antwerp 6 0 1T None None
-corners espn BEL Mechelen Waregem 5 5 1T None None
-corners espn BEL Club Brugge Charleroi 6 0 1T None None
-corners espn BEL Kortrijk Cercle Brugge 2 4 1T None None
-corners espn BEL Oud-Heverlee Leuven Westerlo 6 4 1T None None
-corners espn BEL RAAL La Louviere Beveren 5 4 1T None None
-corners espn BEL Standard St. Gilloise 2 13 1T None None
-corners espn POR Santa Clara Estrela 6 2 1T 3 0
-resultados: 271
+espn historial EPL eventos 490 con córners en historial 490
+espn historial ENG eventos 737 con córners en historial 737
+espn historial EL1 eventos 679 con córners en historial 679
+espn historial SCO eventos 308 con córners en historial 308
+espn historial SC1 eventos 240 con córners en historial 157
+espn historial GB1 eventos 387 con córners en historial 387
+espn historial GER eventos 387 con córners en historial 385
+espn historial SA eventos 490 con córners en historial 490
+espn historial SB eventos 514 con córners en historial 514
+espn historial LL eventos 481 con córners en historial 481
+espn historial LL2 eventos 594 con córners en historial 594
+espn historial L1 eventos 377 con córners en historial 335
+espn historial L2 eventos 369 con córners en historial 368
+espn historial ERE eventos 393 con córners en historial 393
+espn historial BEL eventos 384 con córners en historial 383
+espn historial POR eventos 381 con córners en historial 381
+espn historial TUR eventos 389 con córners en historial 389
+espn historial GRE eventos 307 con córners en historial 137
+espn historial SUI eventos 0 con córners en historial 0
+espn historial BRA eventos 496 con córners en historial 466
+espn historial ARG eventos 603 con córners en historial 562
+espn historial AUT eventos 241 con córners en historial 151
+espn historial DNK eventos 234 con córners en historial 234
+espn historial FIN eventos 0 con córners en historial 0
+espn historial IRL eventos 20 con córners en historial 0
+espn historial JPN eventos 256 con córners en historial 231
+espn historial MEX eventos 271 con córners en historial 271
+espn historial NOR eventos 299 con córners en historial 299
+espn historial POL eventos 0 con córners en historial 0
+espn historial ROU eventos 0 con córners en historial 0
+espn historial RUS eventos 176 con córners en historial 156
+espn historial SWE eventos 280 con córners en historial 280
+espn historial USA eventos 439 con córners en historial 438
+espn historial CHN eventos 275 con córners en historial 275
+espn historial solo ECU partidos 384 con córners 307 con 1T córners 0
+espn historial solo URU partidos 335 con córners 0 con 1T córners 0
+espn historial solo COL partidos 467 con córners 467 con 1T córners 425
+espn historial solo KSA partidos 387 con córners 375 con 1T córners 0
+resultados: 262
 {
- "generated": "2026-12-28T17:48:58.159488+00:00",
+ "generated": "2026-12-29T01:54:00.835669+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
-   "hist": 540,
-   "last_result": "2026-12-21",
-   "has_corners": 540,
-   "has_half": 540,
+   "hist": 550,
+   "last_result": "2026-12-27",
+   "has_corners": 550,
+   "has_half": 550,
    "teams": [
     "Arsenal",
     "Aston Villa",
@@ -106,16 +86,16 @@ resultados: 271
     "Nottingham Forest": "Nott'm Forest",
     "Ipswich Town": "Ipswich"
    },
-   "fixtures_espn": 20,
+   "fixtures_espn": 25,
    "espn_unmatched": 0,
-   "matches": 20
+   "matches": 25
   },
   "ENG": {
    "name": "Championship",
-   "hist": 816,
-   "last_result": "2026-12-19",
-   "has_corners": 816,
-   "has_half": 816,
+   "hist": 828,
+   "last_result": "2026-12-26",
+   "has_corners": 828,
+   "has_half": 828,
    "teams": [
     "Birmingham",
     "Blackburn",
@@ -173,10 +153,10 @@ resultados: 271
   },
   "EL1": {
    "name": "League One",
-   "hist": 784,
-   "last_result": "2026-12-22",
-   "has_corners": 784,
-   "has_half": 784,
+   "hist": 796,
+   "last_result": "2026-12-26",
+   "has_corners": 796,
+   "has_half": 796,
    "teams": [
     "AFC Wimbledon",
     "Barnsley",
@@ -206,4 +186,4 @@ resultados: 271
     "Rotherham",
     "Sheffield Weds",
     "Steven
-partidos: 153
+partidos: 159
