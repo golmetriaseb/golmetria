@@ -54,7 +54,7 @@ corners espn POR Casa Pia Famalicao 14 0 1T 5 0
 corners espn POR Benfica Sp Lisbon 5 4 1T None None
 resultados: 285
 {
- "generated": "2026-12-30T06:27:05.792891+00:00",
+ "generated": "2026-12-30T15:10:20.976112+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
