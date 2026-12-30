@@ -52,9 +52,9 @@ corners espn EL1 Wycombe Stevenage 7 3 1T None None
 corners espn EL1 Reading Peterboro 5 5 1T None None
 corners espn POR Casa Pia Famalicao 14 0 1T 5 0
 corners espn POR Benfica Sp Lisbon 5 4 1T None None
-resultados: 291
+resultados: 285
 {
- "generated": "2026-12-29T23:38:11.838437+00:00",
+ "generated": "2026-12-30T06:27:05.792891+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -102,9 +102,9 @@ resultados: 291
     "Manchester City": "Man City",
     "Tottenham Hotspur": "Tottenham"
    },
-   "fixtures_espn": 22,
+   "fixtures_espn": 26,
    "espn_unmatched": 0,
-   "matches": 22
+   "matches": 26
   },
   "ENG": {
    "name": "Championship",
@@ -202,4 +202,4 @@ resultados: 291
     "Rotherham",
     "Sheffield Weds",
     "Steven
-partidos: 131
+partidos: 139
