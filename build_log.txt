@@ -35,10 +35,10 @@ espn historial CHN eventos 275 con córners en historial 275
 espn historial solo ECU partidos 384 con córners 307 con 1T córners 0
 espn historial solo URU partidos 335 con córners 0 con 1T córners 0
 espn historial solo COL partidos 467 con córners 467 con 1T córners 425
-espn historial solo KSA partidos 387 con córners 375 con 1T córners 0
-resultados: 292
+espn historial solo KSA partidos 389 con córners 377 con 1T córners 0
+resultados: 294
 {
- "generated": "2026-12-31T10:55:28.354502+00:00",
+ "generated": "2026-12-31T18:45:16.844179+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -186,4 +186,4 @@ resultados: 292
     "Rotherham",
     "Sheffield Weds",
     "Steven
-partidos: 131
+partidos: 129
