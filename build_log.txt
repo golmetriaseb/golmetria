@@ -1,4 +1,29 @@
-al JPN eventos 256 con córners en historial 231
+espn historial EPL eventos 500 con córners en historial 500
+espn historial ENG eventos 749 con córners en historial 749
+espn historial EL1 eventos 691 con córners en historial 691
+espn historial SCO eventos 314 con córners en historial 314
+espn historial SC1 eventos 240 con córners en historial 157
+espn historial GB1 eventos 387 con córners en historial 387
+espn historial GER eventos 387 con córners en historial 385
+espn historial SA eventos 490 con córners en historial 490
+espn historial SB eventos 514 con córners en historial 514
+espn historial LL eventos 481 con córners en historial 481
+espn historial LL2 eventos 594 con córners en historial 594
+espn historial L1 eventos 377 con córners en historial 335
+espn historial L2 eventos 369 con córners en historial 368
+espn historial ERE eventos 393 con córners en historial 393
+espn historial BEL eventos 384 con córners en historial 383
+espn historial POR eventos 384 con córners en historial 384
+espn historial TUR eventos 389 con córners en historial 389
+espn historial GRE eventos 307 con córners en historial 137
+espn historial SUI eventos 0 con córners en historial 0
+espn historial BRA eventos 496 con córners en historial 466
+espn historial ARG eventos 603 con córners en historial 562
+espn historial AUT eventos 241 con córners en historial 151
+espn historial DNK eventos 234 con córners en historial 234
+espn historial FIN eventos 0 con córners en historial 0
+espn historial IRL eventos 20 con córners en historial 0
+espn historial JPN eventos 256 con córners en historial 231
 espn historial MEX eventos 271 con córners en historial 271
 espn historial NOR eventos 299 con córners en historial 299
 espn historial POL eventos 0 con córners en historial 0
@@ -11,59 +36,16 @@ espn historial solo ECU partidos 384 con córners 307 con 1T córners 0
 espn historial solo URU partidos 335 con córners 0 con 1T córners 0
 espn historial solo COL partidos 467 con córners 467 con 1T córners 425
 espn historial solo KSA partidos 387 con córners 375 con 1T córners 0
-corners espn EPL Coventry Brentford 2 9 1T 0 7
-corners espn EPL Crystal Palace Bournemouth 3 7 1T 1 3
-corners espn EPL Fulham Arsenal 1 5 1T 1 4
-corners espn EPL Man United Sunderland 1 5 1T 0 2
-corners espn EPL Newcastle Nott'm Forest 10 9 1T 6 4
-corners espn EPL Aston Villa Liverpool 9 5 1T 6 2
-corners espn EPL Ipswich Chelsea 1 8 1T 1 4
-corners espn EPL Hull Leeds 2 7 1T 0 7
-corners espn EPL Tottenham Brighton 3 4 1T None None
-corners espn EPL Everton Man City 4 4 1T 4 1
-corners espn ENG Wrexham Blackburn 7 2 1T 4 0
-corners espn ENG Bristol City Stoke 6 4 1T 2 2
-corners espn ENG Burnley Lincoln 4 3 1T 3 1
-corners espn ENG Derby Sheffield United 3 5 1T 2 1
-corners espn ENG Middlesbrough Bolton 5 6 1T 4 2
-corners espn ENG Millwall Portsmouth 4 9 1T 2 4
-corners espn ENG Norwich Charlton 8 6 1T 4 6
-corners espn ENG Swansea QPR 8 3 1T 2 2
-corners espn ENG Watford Wolves 4 8 1T 2 2
-corners espn ENG West Brom Preston 8 7 1T 4 6
-corners espn ENG Birmingham Cardiff 6 2 1T 1 1
-corners espn ENG Southampton West Ham 3 1 1T 1 0
-corners espn EL1 AFC Wimbledon Luton 3 4 1T None None
-corners espn EL1 Barnsley Burton 2 2 1T None None
-corners espn EL1 Blackpool Bradford 3 13 1T None None
-corners espn EL1 Bromley Oxford 5 7 1T None None
-corners espn EL1 Cambridge Doncaster 6 2 1T None None
-corners espn EL1 Leyton Orient Leicester 8 2 1T None None
-corners espn EL1 Plymouth Milton Keynes Dons 9 5 1T None None
-corners espn EL1 Sheffield Weds Mansfield 4 6 1T None None
-corners espn EL1 Stockport Huddersfield 3 5 1T None None
-corners espn EL1 Wigan Notts County 4 6 1T None None
-corners espn EL1 Wycombe Stevenage 7 3 1T None None
-corners espn EL1 Reading Peterboro 5 5 1T None None
-corners espn SCO Aberdeen Motherwell 7 4 1T None None
-corners espn SCO Dundee United Celtic 5 7 1T None None
-corners espn SCO Hibernian St Mirren 3 9 1T None None
-corners espn SCO Kilmarnock Falkirk 4 4 1T None None
-corners espn SCO Rangers Dundee 13 1 1T None None
-corners espn SCO St Johnstone Hearts 2 7 1T None None
-corners espn POR Estoril Alverca 5 6 1T 3 3
-corners espn POR Casa Pia Famalicao 14 0 1T 5 0
-corners espn POR Benfica Sp Lisbon 5 4 1T None None
 resultados: 292
 {
- "generated": "2026-12-31T02:42:23.025538+00:00",
+ "generated": "2026-12-31T10:55:28.354502+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
-   "hist": 550,
-   "last_result": "2026-12-27",
-   "has_corners": 550,
-   "has_half": 550,
+   "hist": 560,
+   "last_result": "2026-12-30",
+   "has_corners": 560,
+   "has_half": 560,
    "teams": [
     "Arsenal",
     "Aston Villa",
@@ -110,10 +92,10 @@ resultados: 292
   },
   "ENG": {
    "name": "Championship",
-   "hist": 828,
-   "last_result": "2026-12-26",
-   "has_corners": 828,
-   "has_half": 828,
+   "hist": 840,
+   "last_result": "2026-12-29",
+   "has_corners": 840,
+   "has_half": 840,
    "teams": [
     "Birmingham",
     "Blackburn",
@@ -171,10 +153,10 @@ resultados: 292
   },
   "EL1": {
    "name": "League One",
-   "hist": 796,
-   "last_result": "2026-12-26",
-   "has_corners": 796,
-   "has_half": 796,
+   "hist": 808,
+   "last_result": "2026-12-29",
+   "has_corners": 808,
+   "has_half": 808,
    "teams": [
     "AFC Wimbledon",
     "Barnsley",
