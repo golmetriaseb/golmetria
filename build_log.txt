@@ -1,5 +1,4 @@
-rial GER eventos 387 con córners en historial 385
-espn historial SA eventos 490 con córners en historial 490
+n historial 490
 espn historial SB eventos 514 con córners en historial 514
 espn historial LL eventos 481 con córners en historial 481
 espn historial LL2 eventos 594 con córners en historial 594
@@ -29,7 +28,8 @@ espn historial CHN eventos 275 con córners en historial 275
 espn historial solo ECU partidos 384 con córners 307 con 1T córners 0
 espn historial solo URU partidos 335 con córners 0 con 1T córners 0
 espn historial solo COL partidos 467 con córners 467 con 1T córners 425
-espn historial solo KSA partidos 392 con córners 380 con 1T córners 0
+espn historial solo KSA partidos 393 con córners 381 con 1T córners 0
+corners espn EPL Leeds Everton 9 1 1T 5 1
 corners espn ENG Millwall Wolves 3 9 1T 0 5
 corners espn ENG Birmingham Portsmouth 7 2 1T 4 1
 corners espn ENG Bristol City West Ham 3 5 1T 0 0
@@ -41,6 +41,7 @@ corners espn ENG Swansea Charlton 10 2 1T 7 1
 corners espn ENG Watford QPR 7 4 1T 2 0
 corners espn ENG West Brom Stoke 2 6 1T 0 4
 corners espn ENG Wrexham Bolton 10 4 1T 4 2
+corners espn ENG Burnley Sheffield United 8 3 1T 3 2
 corners espn EL1 AFC Wimbledon Peterboro 7 4 1T None None
 corners espn EL1 Barnsley Notts County 8 7 1T None None
 corners espn EL1 Blackpool Doncaster 10 6 1T None None
@@ -50,9 +51,9 @@ corners espn EL1 Reading Milton Keynes Dons 16 2 1T None None
 corners espn EL1 Sheffield Weds Huddersfield 5 8 1T None None
 corners espn EL1 Wigan Bradford 3 10 1T None None
 corners espn EL1 Wycombe Leicester 5 7 1T None None
-resultados: 313
+resultados: 316
 {
- "generated": "2027-01-01T17:24:53.390630+00:00",
+ "generated": "2027-01-01T23:37:41.495214+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -88,7 +89,6 @@ resultados: 313
    "fav": false,
    "fixtures_fd": 10,
    "name_map": {
-    "Leeds United": "Leeds",
     "Brighton & Hove Albion": "Brighton",
     "Manchester United": "Man United",
     "Ipswich Town": "Ipswich",
@@ -98,11 +98,12 @@ resultados: 313
     "AFC Bournemouth": "Bournemouth",
     "Newcastle United": "Newcastle",
     "Manchester City": "Man City",
-    "Tottenham Hotspur": "Tottenham"
+    "Tottenham Hotspur": "Tottenham",
+    "Leeds United": "Leeds"
    },
-   "fixtures_espn": 20,
+   "fixtures_espn": 19,
    "espn_unmatched": 0,
-   "matches": 20
+   "matches": 19
   },
   "ENG": {
    "name": "Championship",
@@ -144,10 +145,9 @@ resultados: 313
    ],
    "fav": true,
    "fixtures_fd": 12,
-   "name_map": {},
-   "fixtures_espn": 1,
+   "fixtures_espn": 0,
    "espn_unmatched": 0,
-   "matches": 11
+   "matches": 0
   },
   "EL1": {
    "name": "League One",
@@ -200,7 +200,7 @@ resultados: 313
    },
    "fixtures_espn": 3,
    "espn_unmatched": 0,
-   "matches": 12
+   "matches": 3
   },
   "SCO": {
    "name": "Premiership",
@@ -208,5 +208,6 @@ resultados: 313
    "last_result": "2026-12-30",
    "has_corners": 351,
    "has_half": 351,
-
-partidos: 136
+   "teams": [
+    "Ab
+partidos: 114
