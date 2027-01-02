@@ -1,5 +1,4 @@
-n historial 490
-espn historial SB eventos 514 con córners en historial 514
+514 con córners en historial 514
 espn historial LL eventos 481 con córners en historial 481
 espn historial LL2 eventos 594 con córners en historial 594
 espn historial L1 eventos 377 con córners en historial 335
@@ -51,9 +50,10 @@ corners espn EL1 Reading Milton Keynes Dons 16 2 1T None None
 corners espn EL1 Sheffield Weds Huddersfield 5 8 1T None None
 corners espn EL1 Wigan Bradford 3 10 1T None None
 corners espn EL1 Wycombe Leicester 5 7 1T None None
-resultados: 299
+corners espn SA Cagliari Genoa 3 3 1T 1 2
+resultados: 300
 {
- "generated": "2027-01-02T06:15:15.248975+00:00",
+ "generated": "2027-01-02T13:50:33.659944+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -207,4 +207,4 @@ resultados: 299
    "matches": 7
   },
   "S
-partidos: 169
+partidos: 168
