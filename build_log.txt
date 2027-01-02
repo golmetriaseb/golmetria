@@ -1,33 +1,18 @@
-514 con córners en historial 514
-espn historial LL eventos 481 con córners en historial 481
-espn historial LL2 eventos 594 con córners en historial 594
-espn historial L1 eventos 377 con córners en historial 335
-espn historial L2 eventos 369 con córners en historial 368
-espn historial ERE eventos 393 con córners en historial 393
-espn historial BEL eventos 384 con córners en historial 383
-espn historial POR eventos 384 con córners en historial 384
-espn historial TUR eventos 389 con córners en historial 389
-espn historial GRE eventos 307 con córners en historial 137
-espn historial SUI eventos 0 con córners en historial 0
-espn historial BRA eventos 496 con córners en historial 466
-espn historial ARG eventos 603 con córners en historial 562
-espn historial AUT eventos 241 con córners en historial 151
-espn historial DNK eventos 234 con córners en historial 234
-espn historial FIN eventos 0 con córners en historial 0
-espn historial IRL eventos 20 con córners en historial 0
-espn historial JPN eventos 256 con córners en historial 231
-espn historial MEX eventos 271 con córners en historial 271
-espn historial NOR eventos 299 con córners en historial 299
-espn historial POL eventos 0 con córners en historial 0
-espn historial ROU eventos 0 con córners en historial 0
-espn historial RUS eventos 176 con córners en historial 156
+ial 156
 espn historial SWE eventos 280 con córners en historial 280
 espn historial USA eventos 439 con córners en historial 438
 espn historial CHN eventos 275 con córners en historial 275
 espn historial solo ECU partidos 384 con córners 307 con 1T córners 0
 espn historial solo URU partidos 335 con córners 0 con 1T córners 0
 espn historial solo COL partidos 467 con córners 467 con 1T córners 425
-espn historial solo KSA partidos 393 con córners 381 con 1T córners 0
+espn historial solo KSA partidos 394 con córners 382 con 1T córners 0
+corners espn EPL Brighton Man United 7 3 1T None None
+corners espn EPL Arsenal Ipswich 11 7 1T 4 4
+corners espn EPL Brentford Crystal Palace 8 8 1T 3 4
+corners espn EPL Liverpool Coventry 16 5 1T 4 2
+corners espn EPL Nott'm Forest Fulham 3 5 1T 3 2
+corners espn EPL Sunderland Hull 5 1 1T 1 0
+corners espn EPL Bournemouth Aston Villa 2 5 1T 1 2
 corners espn EPL Leeds Everton 9 1 1T 5 1
 corners espn ENG Millwall Wolves 3 9 1T 0 5
 corners espn ENG Birmingham Portsmouth 7 2 1T 4 1
@@ -41,6 +26,9 @@ corners espn ENG Watford QPR 7 4 1T 2 0
 corners espn ENG West Brom Stoke 2 6 1T 0 4
 corners espn ENG Wrexham Bolton 10 4 1T 4 2
 corners espn ENG Burnley Sheffield United 8 3 1T 3 2
+corners espn EL1 Cambridge Mansfield 6 5 1T None None
+corners espn EL1 Plymouth Luton 0 6 1T None None
+corners espn EL1 Stockport Burton 10 3 1T None None
 corners espn EL1 AFC Wimbledon Peterboro 7 4 1T None None
 corners espn EL1 Barnsley Notts County 8 7 1T None None
 corners espn EL1 Blackpool Doncaster 10 6 1T None None
@@ -50,10 +38,27 @@ corners espn EL1 Reading Milton Keynes Dons 16 2 1T None None
 corners espn EL1 Sheffield Weds Huddersfield 5 8 1T None None
 corners espn EL1 Wigan Bradford 3 10 1T None None
 corners espn EL1 Wycombe Leicester 5 7 1T None None
+corners espn SCO Dundee Dundee United 4 6 1T None None
+corners espn SCO Falkirk Hibernian 4 4 1T None None
+corners espn SCO Hearts Kilmarnock 13 3 1T None None
+corners espn SCO Motherwell St Johnstone 3 3 1T None None
+corners espn SC1 Inverness C Dunfermline 5 5 1T None None
+corners espn SC1 Raith Rvs Arbroath 4 3 1T None None
+corners espn SC1 Stenhousemuir Partick 7 4 1T None None
 corners espn SA Cagliari Genoa 3 3 1T 1 2
-resultados: 300
+corners espn SA Fiorentina Lazio 11 4 1T 7 0
+corners espn SA Torino Venezia 4 3 1T 2 2
+corners espn SA Roma Frosinone 7 3 1T 3 1
+corners espn LL Vallecano Ath Madrid 7 4 1T 2 2
+corners espn LL Levante Valencia 3 2 1T 2 1
+corners espn LL Sociedad Osasuna 6 6 1T 3 1
+corners espn LL2 Eibar Sociedad B 7 3 1T None None
+corners espn LL2 Girona Sabadell 4 7 1T None None
+corners espn LL2 Valladolid Burgos 4 1 1T None None
+corners espn L1 Brest Marseille 5 1 1T 2 0
+resultados: 328
 {
- "generated": "2027-01-02T13:50:33.659944+00:00",
+ "generated": "2027-01-02T19:27:24.374929+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -89,21 +94,21 @@ resultados: 300
    "fav": false,
    "fixtures_fd": 10,
    "name_map": {
-    "Brighton & Hove Albion": "Brighton",
-    "Manchester United": "Man United",
-    "Ipswich Town": "Ipswich",
-    "Coventry City": "Coventry",
-    "Nottingham Forest": "Nott'm Forest",
-    "Hull City": "Hull",
-    "AFC Bournemouth": "Bournemouth",
     "Newcastle United": "Newcastle",
     "Manchester City": "Man City",
     "Tottenham Hotspur": "Tottenham",
-    "Leeds United": "Leeds"
+    "Brighton & Hove Albion": "Brighton",
+    "AFC Bournemouth": "Bournemouth",
+    "Nottingham Forest": "Nott'm Forest",
+    "Hull City": "Hull",
+    "Ipswich Town": "Ipswich",
+    "Coventry City": "Coventry",
+    "Leeds United": "Leeds",
+    "Manchester United": "Man United"
    },
-   "fixtures_espn": 19,
+   "fixtures_espn": 12,
    "espn_unmatched": 0,
-   "matches": 19
+   "matches": 13
   },
   "ENG": {
    "name": "Championship",
@@ -191,20 +196,23 @@ resultados: 300
    "fav": false,
    "fixtures_fd": 12,
    "name_map": {
-    "Cambridge United": "Cambridge",
-    "Mansfield Town": "Mansfield",
-    "Plymouth Argyle": "Plymouth",
-    "Luton Town": "Luton",
-    "Stockport County": "Stockport",
-    "Burton Albion": "Burton",
     "Oxford United": "Oxford",
+    "Cambridge United": "Cambridge",
     "Doncaster Rovers": "Doncaster",
     "Wycombe Wanderers": "Wycombe",
     "Huddersfield Town": "Huddersfield"
    },
-   "fixtures_espn": 7,
+   "fixtures_espn": 4,
    "espn_unmatched": 0,
-   "matches": 7
+   "matches": 4
   },
-  "S
-partidos: 168
+  "SCO": {
+   "name": "Premiership",
+   "hist": 351,
+   "last_result": "2026-12-30",
+   "has_corners": 351,
+   "has_half": 351,
+   "teams": [
+    "Aberdeen",
+    "Celtic
+partidos: 140
