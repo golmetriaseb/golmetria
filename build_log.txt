@@ -51,9 +51,9 @@ corners espn EL1 Reading Milton Keynes Dons 16 2 1T None None
 corners espn EL1 Sheffield Weds Huddersfield 5 8 1T None None
 corners espn EL1 Wigan Bradford 3 10 1T None None
 corners espn EL1 Wycombe Leicester 5 7 1T None None
-resultados: 316
+resultados: 299
 {
- "generated": "2027-01-01T23:37:41.495214+00:00",
+ "generated": "2027-01-02T06:15:15.248975+00:00",
  "leagues": {
   "EPL": {
    "name": "Premier League",
@@ -196,18 +196,15 @@ resultados: 316
     "Plymouth Argyle": "Plymouth",
     "Luton Town": "Luton",
     "Stockport County": "Stockport",
-    "Burton Albion": "Burton"
+    "Burton Albion": "Burton",
+    "Oxford United": "Oxford",
+    "Doncaster Rovers": "Doncaster",
+    "Wycombe Wanderers": "Wycombe",
+    "Huddersfield Town": "Huddersfield"
    },
-   "fixtures_espn": 3,
+   "fixtures_espn": 7,
    "espn_unmatched": 0,
-   "matches": 3
+   "matches": 7
   },
-  "SCO": {
-   "name": "Premiership",
-   "hist": 351,
-   "last_result": "2026-12-30",
-   "has_corners": 351,
-   "has_half": 351,
-   "teams": [
-    "Ab
-partidos: 114
+  "S
+partidos: 169
